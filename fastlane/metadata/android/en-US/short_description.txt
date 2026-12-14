@@ -1,0 +1,1 @@
+Offline image-to-text recognition with local history and batch processing

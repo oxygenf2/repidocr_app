@@ -1,0 +1,2680 @@
+{
+  "reviewed": "2026-12-13",
+  "artifacts": [
+    {
+      "id": "android-ndk",
+      "name": "Android NDK r27: libc++, runtime and header notices",
+      "scope": "bundled",
+      "licenses": [
+        {
+          "name": "LLVM / Apache-2.0 with LLVM exceptions and upstream terms"
+        }
+      ],
+      "source": "https://android.googlesource.com/platform/ndk/+/ndk-r27/",
+      "documents": [
+        {
+          "name": "NOTICE",
+          "path": "texts/4d5224d1c0b54ffa88b0dc0088191638fdbb7227835095dfb98f7f66b416a323.txt"
+        },
+        {
+          "name": "NOTICE.toolchain",
+          "path": "texts/cbe3237be53c0a819f8df6aac5358fdee848eee3b6571b4e2ca20767ebd7465e.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ]
+    },
+    {
+      "id": "androidx.activity:activity-compose:1.9.3",
+      "name": "androidx.activity:activity-compose:1.9.3",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/activity/activity-compose/1.9.3/activity-compose-1.9.3-sources.jar",
+      "sourceSha256": "eb2a665afefbeec3f8025657c9ac7da4429d3a749d33746ec28b9fc3e69e6855",
+      "artifactSha256": "0f5098a9e2b173a6c5a48f08251e7e949be12e6ee8b3a587b13b0830f1639297",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/8ac2fc1887fc81d1da318df0ea6273c56a4d8a3a5fe4e39e87712d1a79f03b89.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.activity:activity-ktx:1.9.3",
+      "name": "androidx.activity:activity-ktx:1.9.3",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/activity/activity-ktx/1.9.3/activity-ktx-1.9.3-sources.jar",
+      "sourceSha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+      "artifactSha256": "e2da34f68cac557986280198e5c1546b8a245269b050b1cc90b56916dbf69201",
+      "documents": [
+        {
+          "name": "Published artifact metadata",
+          "path": "texts/a0f118e1c80519e53de37d42297b05fe744e9308888a1b51e6bc90f5a8af8ae5.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.activity:activity:1.9.3",
+      "name": "androidx.activity:activity:1.9.3",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.9.3/activity-1.9.3-sources.jar",
+      "sourceSha256": "3b95a45ba13704e4872ba0f2755b13ab7013e7f7c08bb8a208417a2b66622e74",
+      "artifactSha256": "7e45d2023dc17d715ffff3dc5792f798642c4ae11c948006b1752ab9edda5707",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/2879775242a652bddd7c89f6a0fa67ced55930682bec713d160e23110694d903.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.annotation:annotation-experimental:1.4.1",
+      "name": "androidx.annotation:annotation-experimental:1.4.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-experimental/1.4.1/annotation-experimental-1.4.1-sources.jar",
+      "sourceSha256": "783a221a7c1093ff8932053998a69a24489f7930806a32b55366108146d29c1d",
+      "artifactSha256": "6bd4c7c7476f8260cd3bdbb81183583e93fc9f790c27dea7dc314181cbf87aa0",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/202b99df5d42f861a4e5caacc990a78b7acdaee53fa374938a8754f7935476e3.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.annotation:annotation-jvm:1.8.1",
+      "name": "androidx.annotation:annotation-jvm:1.8.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.8.1/annotation-jvm-1.8.1-sources.jar",
+      "sourceSha256": "5add69d7bb907ade52823bf4b15730a1a32cfce6657bfbe7eb865b00107a6369",
+      "artifactSha256": "9aab326d9492800991854360ac248f493ce7f7c3183519309b78ace9e240f6f6",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/c785b0a430b214004d6bb241462bef060c8cc840b914f8919f4995bee25a3c10.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.appcompat:appcompat-resources:1.7.0",
+      "name": "androidx.appcompat:appcompat-resources:1.7.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat-resources/1.7.0/appcompat-resources-1.7.0-sources.jar",
+      "sourceSha256": "cacf441fbbec0ebf12b4308bbeeb9a7389387c35a66f13bd2551dc328cf33ead",
+      "artifactSha256": "55b6778602680f3c288ce350a2c2d3dd158d97dbffc63476275826655582c388",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/38979cdbd88c4404829ef7687e705e3b2f2c347e5f45f54b4613a4f15509cec8.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.appcompat:appcompat:1.7.0",
+      "name": "androidx.appcompat:appcompat:1.7.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat/1.7.0/appcompat-1.7.0-sources.jar",
+      "sourceSha256": "6e3d3af46fbd9cb51ce6feb791274a9c2da11b64ba7b967a5dd12915e0aa031a",
+      "artifactSha256": "67189713b30a3fab6971713cc5fab1cb7f022bcf648a257563715c91d719d584",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/f05b9f392392df444c3eb254a04c5f085eb473d3bf07d93c48e3b74ea4d9ae53.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.arch.core:core-common:2.2.0",
+      "name": "androidx.arch.core:core-common:2.2.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-common/2.2.0/core-common-2.2.0-sources.jar",
+      "sourceSha256": "563d430880d847890029234386ef03adb95403c34f3c9dec3a7002e2f4007ae4",
+      "artifactSha256": "65308a06b1c00ee186cb9e19321383f043b993813f1522c47f4a3e3303bdba41",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/768f8c7388691bf175d55d8107d3bb9cd7c64ac1f74411309d0b138fa9895cb0.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.arch.core:core-runtime:2.2.0",
+      "name": "androidx.arch.core:core-runtime:2.2.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-runtime/2.2.0/core-runtime-2.2.0-sources.jar",
+      "sourceSha256": "4adaab3a8ab711634d566d2e239e199af8b5ac92c1de85540dc34c7040754e96",
+      "artifactSha256": "a1be5e0caa2b07623862af6ae21b3ab0718123245184d0e30dea81b53f990a47",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/75dbadc0b3159a276c67a0bf4f5e7fb11b02fec4223eae12aa3a64e195a4fca6.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.autofill:autofill:1.0.0",
+      "name": "androidx.autofill:autofill:1.0.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/autofill/autofill/1.0.0/autofill-1.0.0-sources.jar",
+      "sourceSha256": "05d18219a30b897f96b2eed2480329ce48da34cfba6416ecfde1289674a1f35f",
+      "artifactSha256": "c9468f56e05006ea151a426c54957cd0799b8b83a579d2846dd22061f33e5ecd",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/0fb76639cf65ffb51bcc4bdf5c15623ef6cd1c4ae400c99fcf32187123bbc35c.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.camera:camera-camera2:1.4.1",
+      "name": "androidx.camera:camera-camera2:1.4.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/camera/camera-camera2/1.4.1/camera-camera2-1.4.1-sources.jar",
+      "sourceSha256": "ff32a55a5fe3c0d4d48ada26bda3b66b2f6aa524a16c663785d13186260410b3",
+      "artifactSha256": "173253ed32c2f60e77081aab72e61dbcc4e767c9fe56cbb9b88f762b7725e99b",
+      "documents": [
+        {
+          "name": "META-INF/androidx/camera/camera-camera2/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "sources!/META-INF/androidx/camera/camera-camera2/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/c305ddd6cdb30fd94f7f4d7ce1b24521c5e64d4a6b4e43cd55ad75a695a0480f.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.camera:camera-core:1.4.1",
+      "name": "androidx.camera:camera-core:1.4.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        },
+        {
+          "name": "BSD License",
+          "url": "https://chromium.googlesource.com/libyuv/libyuv/+/refs/heads/main/README.chromium"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/camera/camera-core/1.4.1/camera-core-1.4.1-sources.jar",
+      "sourceSha256": "0dc32d6beaea2f385b4a7226b536f46f588701d49844cc31df5c201e9166f73c",
+      "artifactSha256": "6c77068806cf259bbaa7ed955935bf2cd16dc103feb32f7ae3d55823fc9fcfc7",
+      "documents": [
+        {
+          "name": "META-INF/androidx/camera/camera-core/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "sources!/META-INF/androidx/camera/camera-core/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/c305ddd6cdb30fd94f7f4d7ce1b24521c5e64d4a6b4e43cd55ad75a695a0480f.txt"
+        },
+        {
+          "name": "libyuv BSD license (native image processing)",
+          "source": "https://chromium.googlesource.com/libyuv/libyuv/+/refs/heads/main/LICENSE?format=TEXT",
+          "path": "texts/2b2cc1180c7e6988328ad2033b04b80117419db9c4c584918bbb3cfec7e9364f.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.camera:camera-lifecycle:1.4.1",
+      "name": "androidx.camera:camera-lifecycle:1.4.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/camera/camera-lifecycle/1.4.1/camera-lifecycle-1.4.1-sources.jar",
+      "sourceSha256": "6859424cdb0ba3cf806ed0a56ae28722cc0a2252b1b9e6e150a23745a805ed07",
+      "artifactSha256": "8324adb2c047905fffbd10a5bd978818157943619b91fcf410de94bd97b619a9",
+      "documents": [
+        {
+          "name": "META-INF/androidx/camera/camera-lifecycle/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "sources!/META-INF/androidx/camera/camera-lifecycle/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/a65a78e6c7f5ca92dcb1c0a2d84325f6f303a4d6c5bc2bba2ac4cddc046654b1.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.camera:camera-video:1.4.1",
+      "name": "androidx.camera:camera-video:1.4.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/camera/camera-video/1.4.1/camera-video-1.4.1-sources.jar",
+      "sourceSha256": "c4ceab524304b970824699df25d8b92210d22445f26df0eada701f99440e1582",
+      "artifactSha256": "9b1b33b94a9708848df1a2b941f7ad3d8e982b692634a779fc3722ac7236010e",
+      "documents": [
+        {
+          "name": "META-INF/androidx/camera/camera-video/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "sources!/META-INF/androidx/camera/camera-video/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/be20871f58c83b36847d74bb8d89214e7e4c198ac16b086cd4f2050c92328fe2.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.camera:camera-view:1.4.1",
+      "name": "androidx.camera:camera-view:1.4.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/camera/camera-view/1.4.1/camera-view-1.4.1-sources.jar",
+      "sourceSha256": "6840fac8c2a3769fe8264b781966a9d1ad0cb082eaf7802deef24fd286b50a15",
+      "artifactSha256": "e4a1a2d1c11227ebbf58c472a7b8600216003dc155fd0a763f366bb14c698d7e",
+      "documents": [
+        {
+          "name": "META-INF/androidx/camera/camera-view/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "sources!/META-INF/androidx/camera/camera-view/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/be20871f58c83b36847d74bb8d89214e7e4c198ac16b086cd4f2050c92328fe2.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.collection:collection-jvm:1.4.4",
+      "name": "androidx.collection:collection-jvm:1.4.4",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-jvm/1.4.4/collection-jvm-1.4.4-sources.jar",
+      "sourceSha256": "9a7356be2b3c978c2cfd5b7779745c808b28964b1975b4d746f1bf648b021e15",
+      "artifactSha256": "539a43428df8a337622fb781401f5f0cdcd52d8b3615f0085af51c90002ff333",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/644e98dd9449041dcc87387fb5b9c0447f5697a670e65e0e4a472d1cfb3fc240.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.collection:collection-ktx:1.4.4",
+      "name": "androidx.collection:collection-ktx:1.4.4",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-ktx/1.4.4/collection-ktx-1.4.4-sources.jar",
+      "sourceSha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+      "artifactSha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+      "documents": [
+        {
+          "name": "Published artifact metadata",
+          "path": "texts/59ec4ad34a2ab9ad07516a026ffe764fbb666f2ab82d549f1a6879799203265b.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.animation:animation-android:1.7.6",
+      "name": "androidx.compose.animation:animation-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-android/1.7.6/animation-android-1.7.6-sources.jar",
+      "sourceSha256": "5f93be23296f2ed6d66b891b66368dc84ff5241da38d8f6310a3f11f8274fa4e",
+      "artifactSha256": "01f349d54cf9ec41cd0adf5d8c2a869c2c245b8dbb6be5a57e7ebe3d68d31791",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/d923ab8c02a1d1dfd73478bb851fc83af90c9e5b3dd2db559465cb23f0613254.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.animation:animation-core-android:1.7.6",
+      "name": "androidx.compose.animation:animation-core-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-core-android/1.7.6/animation-core-android-1.7.6-sources.jar",
+      "sourceSha256": "0215e46a5927a8c1dbaa472c95c724bcd0be2e7bad1870e550bfd79ba624d28a",
+      "artifactSha256": "9722d4fccd4a9e95910baa16652563ba92a5829f9d6e09194850447e3cd9983a",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/be20871f58c83b36847d74bb8d89214e7e4c198ac16b086cd4f2050c92328fe2.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.foundation:foundation-android:1.7.6",
+      "name": "androidx.compose.foundation:foundation-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-android/1.7.6/foundation-android-1.7.6-sources.jar",
+      "sourceSha256": "9ef0e1374151427556812b677b8f2932dc65d402ac2052fa597bc736c16588e0",
+      "artifactSha256": "5ccb96bab040a70f7fdd577faaad75343261c006d42fcc5723a38f50a82f597c",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/7beb945c36a278891bc7392a9b1579ba43888e250114d93956944a9dba6e5bd3.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.foundation:foundation-layout-android:1.7.6",
+      "name": "androidx.compose.foundation:foundation-layout-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-layout-android/1.7.6/foundation-layout-android-1.7.6-sources.jar",
+      "sourceSha256": "b1c9b15552eefc2a41fdd108e5c35dfe4a7d7f8fac7b47a584b28f7cb58342f6",
+      "artifactSha256": "296e14e2b37f7ba09e4185637f71409199bced21d5a070fe26f6dc6b26d588b6",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/be20871f58c83b36847d74bb8d89214e7e4c198ac16b086cd4f2050c92328fe2.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.material3:material3-android:1.3.1",
+      "name": "androidx.compose.material3:material3-android:1.3.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.3.1/material3-android-1.3.1-sources.jar",
+      "sourceSha256": "f9271682793212c74ac38f98707814c3945d19d7939cb157e27e87b546367cc0",
+      "artifactSha256": "752473d4ea271f822858c313ec0d857ab05249021906f3005b30f2b1fcd0dcc0",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/e2248bafe84e5ad10c3be36b5d9b3a38bf21879eed5268ce55ce4486516d8354.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.material:material-android:1.7.6",
+      "name": "androidx.compose.material:material-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/material/material-android/1.7.6/material-android-1.7.6-sources.jar",
+      "sourceSha256": "98389d878a4c311195efb68cbee33e023b49bbfca0a04349d8590ba6d8a66acd",
+      "artifactSha256": "739b4547e028a47c391d80e731f7b82dae3f083ca912b1d3612745cb4c288297",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/fa82cde0264ac357e29fe4514e99b3b5a6a860d067b75029ac3891b55f54eee7.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "debug only"
+    },
+    {
+      "id": "androidx.compose.material:material-icons-core-android:1.7.6",
+      "name": "androidx.compose.material:material-icons-core-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/material/material-icons-core-android/1.7.6/material-icons-core-android-1.7.6-sources.jar",
+      "sourceSha256": "b3f1be7fda4d13a6d938bb918275ddc143e9d6a2007727f284778480526f5f16",
+      "artifactSha256": "48d182051236b1dfec829b33bf4d3fd06d03c2876d532208e3f7490159d65c46",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/e251b3d95f39d90ac8726e572300b194f0a5a6854c2ae43f1938dfc5a58e5d5c.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.material:material-ripple-android:1.7.6",
+      "name": "androidx.compose.material:material-ripple-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/material/material-ripple-android/1.7.6/material-ripple-android-1.7.6-sources.jar",
+      "sourceSha256": "ef8710a7152243363ce61099827c5e07618dd2911032311da38b0275cdebea4e",
+      "artifactSha256": "4f4b176d09191141e43023c85bb9f5a7de8f519efdd90c3d0a7dc953b3b2a8da",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/fd59656c9212c21f25784ad4fbb9718534e625d6bf316dbb664c56ad529e12ce.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.runtime:runtime-android:1.7.6",
+      "name": "androidx.compose.runtime:runtime-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-android/1.7.6/runtime-android-1.7.6-sources.jar",
+      "sourceSha256": "8a428e4b58828d004e96c7257db9ceb673832dab3e1da1756328fc7d5d5c33ef",
+      "artifactSha256": "482942683274e1961727b2a76d68fe4ab4abb8145fd8b3146142144ce0b25311",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/f36018a08fff16a8390f9b135650547ca1040d5024725342b7875d48e6eba946.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.runtime:runtime-saveable-android:1.7.6",
+      "name": "androidx.compose.runtime:runtime-saveable-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-saveable-android/1.7.6/runtime-saveable-android-1.7.6-sources.jar",
+      "sourceSha256": "909185ecf261fa573b8b3b8819df240da4ee6cc1b09e41fcde715a5150c25f71",
+      "artifactSha256": "802c98303c250a91b89d6b703c3eab73bff6cd220a85fdd10e17ca126f954879",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/7823d6e8b41b10ffca4c0ad0e9988bddace698f36aa26827a86f8b59598b1623.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.ui:ui-android:1.7.6",
+      "name": "androidx.compose.ui:ui-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-android/1.7.6/ui-android-1.7.6-sources.jar",
+      "sourceSha256": "0d72b414bba41ea48dc599cbd06d326cb860aa511bdf42fe8cbce07690cad8fc",
+      "artifactSha256": "42df06e3390808c85256a7efd74d448da71cbc168b41497a30535045c926f5b0",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/be20871f58c83b36847d74bb8d89214e7e4c198ac16b086cd4f2050c92328fe2.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.ui:ui-geometry-android:1.7.6",
+      "name": "androidx.compose.ui:ui-geometry-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-geometry-android/1.7.6/ui-geometry-android-1.7.6-sources.jar",
+      "sourceSha256": "e434f2a538a85c4145d9c856fc180f25404656b4e20056cdea17f0b40ad4710a",
+      "artifactSha256": "63eb3d049a8c819e3805d51ce15b9203249ce960ecfd53251126592047bc2ff0",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/6b7c3d7140b51af16c66acad9b487f5d08bfdc9c1e2b8b40375820c5fb79e1f8.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.ui:ui-graphics-android:1.7.6",
+      "name": "androidx.compose.ui:ui-graphics-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-graphics-android/1.7.6/ui-graphics-android-1.7.6-sources.jar",
+      "sourceSha256": "986aa29c5b1909d669055f22764b17b082de4b7a49a82c58435efbe6a7e7f5c4",
+      "artifactSha256": "00c96a2e54b03bc0b72b8fc4327bd2a75b689c689aa01295d870141eb9ddddd0",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/9d5d98c09800282b5dee50a558e6d3016371185ed891b939e9bd2c6fa3968ebb.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.ui:ui-text-android:1.7.6",
+      "name": "androidx.compose.ui:ui-text-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-text-android/1.7.6/ui-text-android-1.7.6-sources.jar",
+      "sourceSha256": "e2340666ac494b0712498f4d796da256a7d9fc2f078006dbdb5b1697537dd406",
+      "artifactSha256": "d2291842f1c3e8e70c4cb5c962c0754e463e023fef906f3437c209a096c09ec7",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/835b99f93ce1203ed9ccb2c4760337f992c18f52c870ca51781880c66e5bc3a3.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.ui:ui-tooling-android:1.7.6",
+      "name": "androidx.compose.ui:ui-tooling-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-tooling-android/1.7.6/ui-tooling-android-1.7.6-sources.jar",
+      "sourceSha256": "5b64f36601c14d86f10c00306fd182a7e94063bd3b2dd4a575e2a7003cd556dd",
+      "artifactSha256": "f34446fdb8bf7594c9ecf037d2661db68becef40d7845415448803f1560bdecb",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/1443431ca544c4068f0ca754b8bc229daea4bea808e6d51ed870fcc718277968.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "debug only"
+    },
+    {
+      "id": "androidx.compose.ui:ui-tooling-data-android:1.7.6",
+      "name": "androidx.compose.ui:ui-tooling-data-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-tooling-data-android/1.7.6/ui-tooling-data-android-1.7.6-sources.jar",
+      "sourceSha256": "b611275c3e2d05e078cbf4c724905065c367c7928cf3bb68a06d1bb3db6646b2",
+      "artifactSha256": "70816bf7083e076ee824193661052efd97a2776fc721c0f5e6956aecf2a0d34e",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/7823d6e8b41b10ffca4c0ad0e9988bddace698f36aa26827a86f8b59598b1623.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "debug only"
+    },
+    {
+      "id": "androidx.compose.ui:ui-tooling-preview-android:1.7.6",
+      "name": "androidx.compose.ui:ui-tooling-preview-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-tooling-preview-android/1.7.6/ui-tooling-preview-android-1.7.6-sources.jar",
+      "sourceSha256": "f76b360ee60d9e4524ae43b3ccdfb11537493baa240d71e741c429d2a03a16a3",
+      "artifactSha256": "800e929cead9d30f079f378eb51fb52cddea2c3575ee8a5442ec6dc8a4adaca1",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/4927c3599fab7dfd81b51aa8de5c81c22f9eb17a42fe24a468d14e1e44723f27.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.ui:ui-unit-android:1.7.6",
+      "name": "androidx.compose.ui:ui-unit-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-unit-android/1.7.6/ui-unit-android-1.7.6-sources.jar",
+      "sourceSha256": "5b45772b6f0b463bf21646c7bc4d2f8c29df0e21cda724bbfa84b47711c46647",
+      "artifactSha256": "9ed6214fdd4da272b0b2582c428f8c3dce5ce6a186c47daaf9fc01aec226a199",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/e7b62a2db22cf72350d8d56c9adfe502c912f70e67412dc8ad0e0d83525e9a39.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.compose.ui:ui-util-android:1.7.6",
+      "name": "androidx.compose.ui:ui-util-android:1.7.6",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-util-android/1.7.6/ui-util-android-1.7.6-sources.jar",
+      "sourceSha256": "ee128e663af03a00a6301537c061c2df583fd8eae243af2fac6bfe3a1b555f3e",
+      "artifactSha256": "f74120949fd8f82fbfbcc3793246108f9554df0f51ecc7fb5d721ac971c4394a",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/6b7c3d7140b51af16c66acad9b487f5d08bfdc9c1e2b8b40375820c5fb79e1f8.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.concurrent:concurrent-futures-ktx:1.1.0",
+      "name": "androidx.concurrent:concurrent-futures-ktx:1.1.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures-ktx/1.1.0/concurrent-futures-ktx-1.1.0-sources.jar",
+      "sourceSha256": "1490f45d9a2a3781548eca5231629f378828d685b3b035fb07e29a287e930165",
+      "artifactSha256": "1968bf52039e38636aa6f114cd17d7256919d1e8997417716fef9d1da1f24d85",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/0fb76639cf65ffb51bcc4bdf5c15623ef6cd1c4ae400c99fcf32187123bbc35c.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.concurrent:concurrent-futures:1.1.0",
+      "name": "androidx.concurrent:concurrent-futures:1.1.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0-sources.jar",
+      "sourceSha256": "cc06fb6045a6c066f50e237a3c2126bc88c16d358a57b3612ba633c9f530b0a0",
+      "artifactSha256": "0ce067c514a0d1049d1bebdf709e344ed3266fe9744275682937cdcb13334e9e",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/768f8c7388691bf175d55d8107d3bb9cd7c64ac1f74411309d0b138fa9895cb0.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.core:core-ktx:1.15.0",
+      "name": "androidx.core:core-ktx:1.15.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.15.0/core-ktx-1.15.0-sources.jar",
+      "sourceSha256": "5bedb726f4388be868bb5e35d5f726e1c5745d3ea285fd5138288571182860c1",
+      "artifactSha256": "c72c97ff4a32308bcaf3061eea5ddf33455ce413cee4aa1d5c82440c5759d4bc",
+      "documents": [
+        {
+          "name": "META-INF/androidx/core/core-ktx/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "sources!/META-INF/androidx/core/core-ktx/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/2262188383294c04a5ada36ee5f7fe8537e076a2b0c7840e8347074e1ffd61df.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.core:core:1.15.0",
+      "name": "androidx.core:core:1.15.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/core/core/1.15.0/core-1.15.0-sources.jar",
+      "sourceSha256": "f56a83aa404e6bba2065b7bacfb18b38f070c8861068fed656dd04570644a0e3",
+      "artifactSha256": "432b85a1974076e14b487ece4a28c59a84f1b9efc3fc8be72cd7f05d32055e51",
+      "documents": [
+        {
+          "name": "META-INF/androidx/core/core/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "sources!/META-INF/androidx/core/core/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/7c54bda5665ab0ff40eb16e897e665e0e7135629de19b3a882e6638896ab5c7a.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.cursoradapter:cursoradapter:1.0.0",
+      "name": "androidx.cursoradapter:cursoradapter:1.0.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/cursoradapter/cursoradapter/1.0.0/cursoradapter-1.0.0-sources.jar",
+      "sourceSha256": "99b72a3aec8c9edfd9de20f5913ce4c413bca2f0cf9877b504e26aa03ef50323",
+      "artifactSha256": "a81c8fe78815fa47df5b749deb52727ad11f9397da58b16017f4eb2c11e28564",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/768f8c7388691bf175d55d8107d3bb9cd7c64ac1f74411309d0b138fa9895cb0.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.customview:customview-poolingcontainer:1.0.0",
+      "name": "androidx.customview:customview-poolingcontainer:1.0.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/customview/customview-poolingcontainer/1.0.0/customview-poolingcontainer-1.0.0-sources.jar",
+      "sourceSha256": "0715571baa86e8f7683fcc1d59fe2881c5e8603af9ff212c82423ae098d34c62",
+      "artifactSha256": "3584102fc49bf399c56e3b7be4bfe12000c46112320cd8cf85cc0a8f93f3e752",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/b698582c54bfdc53aace53dba7612f36ddbb0259cfddd6168604e1e0e56212ee.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.customview:customview:1.0.0",
+      "name": "androidx.customview:customview:1.0.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/customview/customview/1.0.0/customview-1.0.0-sources.jar",
+      "sourceSha256": "87c910a3c3c5d1e4881ebcc7a8f7fced04fdad6ff1f8e5ff7f100adf62df1787",
+      "artifactSha256": "20e5b8f6526a34595a604f56718da81167c0b40a7a94a57daa355663f2594df2",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/768f8c7388691bf175d55d8107d3bb9cd7c64ac1f74411309d0b138fa9895cb0.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.datastore:datastore-android:1.1.1",
+      "name": "androidx.datastore:datastore-android:1.1.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/datastore/datastore-android/1.1.1/datastore-android-1.1.1-sources.jar",
+      "sourceSha256": "09186429ebf9da4236ff7a0b164fb117bae713cdc22f3b3cd79bc2deaf0cf6f2",
+      "artifactSha256": "fce724038fea3bdef7b0d1aaf10cda6614b61bec66571750cc9be7048b950119",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/751c544e319f7359e8ec8ac5a0f26cf1f887973d9845ca4bfd39e845cd48c7f6.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.datastore:datastore-core-android:1.1.1",
+      "name": "androidx.datastore:datastore-core-android:1.1.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/datastore/datastore-core-android/1.1.1/datastore-core-android-1.1.1-sources.jar",
+      "sourceSha256": "889d33bafbc7b9827a2461eebe07b8a42b15612cfe9c83df49439b8d74ec87d7",
+      "artifactSha256": "883abc911e4b14119959e44e20a520523f59c303e834d6b325007b3ee5e9cb6c",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/1d5c093ceaf2181dc784b26b59c672bd398d7f842a9ebf4165f1121544a28e22.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.datastore:datastore-core-okio-jvm:1.1.1",
+      "name": "androidx.datastore:datastore-core-okio-jvm:1.1.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/datastore/datastore-core-okio-jvm/1.1.1/datastore-core-okio-jvm-1.1.1-sources.jar",
+      "sourceSha256": "68b84f7449303e003d879bc383d6841a9df5a213cc33d4cd7fcda69d3bac1753",
+      "artifactSha256": "5071d03c7be9555fd81e5bd522b490a06a89694e4b937f307da72bc74e33c34a",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/098ca21a7be9224c03b2c4966bbec5c1b3c7511f391545373c2b450fae6541e4.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.datastore:datastore-preferences-android:1.1.1",
+      "name": "androidx.datastore:datastore-preferences-android:1.1.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/datastore/datastore-preferences-android/1.1.1/datastore-preferences-android-1.1.1-sources.jar",
+      "sourceSha256": "c66873f4fd455388d75d7d2bb82503b73de6930e7ed5702b1900754300185938",
+      "artifactSha256": "0f15760838ff0413521ab1596e8ac5c999c3822d1fcc3f38ce6d6f562aeebbac",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/4ec0dbd193320adc223d1fe7aae3414b909022f4d220dbbc5402022b55b75bb4.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.datastore:datastore-preferences-core-jvm:1.1.1",
+      "name": "androidx.datastore:datastore-preferences-core-jvm:1.1.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/datastore/datastore-preferences-core-jvm/1.1.1/datastore-preferences-core-jvm-1.1.1-sources.jar",
+      "sourceSha256": "365f8ce322087ef0fa80d8554f7681df150839176cf88113c9e979d80b154756",
+      "artifactSha256": "bd2c7f41cb7d6e857903a03aa4da4dddc831445bd4148f1ac8d0a81f509d0628",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/84435e6fc135fe67951ab7074fda1173868000097803553f2aef2b4e60465565.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.drawerlayout:drawerlayout:1.0.0",
+      "name": "androidx.drawerlayout:drawerlayout:1.0.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/drawerlayout/drawerlayout/1.0.0/drawerlayout-1.0.0-sources.jar",
+      "sourceSha256": "3702e90acc99c16d192eada8467aea9595d1c3fff3e2155ffe66e5f31e334513",
+      "artifactSha256": "9402442cdc5a43cf62fb14f8cf98c63342d4d9d9b805c8033c6cf7e802749ac1",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/768f8c7388691bf175d55d8107d3bb9cd7c64ac1f74411309d0b138fa9895cb0.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.emoji2:emoji2-views-helper:1.3.0",
+      "name": "androidx.emoji2:emoji2-views-helper:1.3.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2-views-helper/1.3.0/emoji2-views-helper-1.3.0-sources.jar",
+      "sourceSha256": "ae8f9eac6a0627a136f631af717e6fab86a69e45c83765661e3795f7bbef3562",
+      "artifactSha256": "9a1351295a4f739df0efe8344adaa9afb34856c3af584d4a9afbec105a45b90b",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/b698582c54bfdc53aace53dba7612f36ddbb0259cfddd6168604e1e0e56212ee.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.emoji2:emoji2:1.3.0",
+      "name": "androidx.emoji2:emoji2:1.3.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2/1.3.0/emoji2-1.3.0-sources.jar",
+      "sourceSha256": "cd9b28e11cc5b9dacb5187ce2db89f97650a4c71c6ccf0aaa41a68cf8863c409",
+      "artifactSha256": "2bf23818b23a996ddaa1b5fd5bb32129daff6bbb2dce15166e2fccdd2010b1a5",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/fdd91a445696c938e07002a717ac4ad7050018c0a30e62f631af1fc0af6d7286.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.exifinterface:exifinterface:1.3.2",
+      "name": "androidx.exifinterface:exifinterface:1.3.2",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/exifinterface/exifinterface/1.3.2/exifinterface-1.3.2-sources.jar",
+      "sourceSha256": "8f59d756a6bc00ced77ff73540106f42a19cb38fa231503f127a962de7db28b6",
+      "artifactSha256": "8770c180103e0b8c04a07eb4c59153af639b09eca25deae9bdcdaf869d1e5b6b",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/0bd6ff574e7c6808f944a623809a99ce5af890be210d18420285362c9833d594.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.fragment:fragment:1.5.4",
+      "name": "androidx.fragment:fragment:1.5.4",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/fragment/fragment/1.5.4/fragment-1.5.4-sources.jar",
+      "sourceSha256": "388140b5e899ea70dceb7de93ebe732b7d534a14ca87014895faf19ef74ac8fe",
+      "artifactSha256": "bc3c2431dda42e94bb9511c587eae890d276e4aafe393a8da7b00169186dafde",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/3c91fa14c8494567f681788892a49d68964181d6211dce732618e59a25eda5fa.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.graphics:graphics-path:1.0.1",
+      "name": "androidx.graphics:graphics-path:1.0.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/graphics/graphics-path/1.0.1/graphics-path-1.0.1-sources.jar",
+      "sourceSha256": "9f1b5995b9577a8876525c3411ebb2a49f9ef0e875f6aec3059e807596dc6ca6",
+      "artifactSha256": "8ca4032b6d79b351f0b59ad4b580eddbb9423e1652f7c958830687f1eee2ec03",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/28d3d070f12a586ddcd90f5909f7396ca768209289ce9f56e806552fb4471ae8.txt"
+        },
+        {
+          "name": "Skia BSD license (native path operations)",
+          "source": "https://skia.googlesource.com/skia/+/refs/heads/main/LICENSE?format=TEXT",
+          "path": "texts/5f787c1dee3c56547f09ccc2906ab5f5293c4d8dd6c8654e573216c38e908dbd.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.interpolator:interpolator:1.0.0",
+      "name": "androidx.interpolator:interpolator:1.0.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/interpolator/interpolator/1.0.0/interpolator-1.0.0-sources.jar",
+      "sourceSha256": "fa13ada71fe7bd9461f622f418e7c16a18e85da7708fb505c75229a9b8830345",
+      "artifactSha256": "33193135a64fe21fa2c35eec6688f1a76e512606c0fc83dc1b689e37add7732a",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/768f8c7388691bf175d55d8107d3bb9cd7c64ac1f74411309d0b138fa9895cb0.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-common-java8:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-common-java8:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-java8/2.8.7/lifecycle-common-java8-2.8.7-sources.jar",
+      "sourceSha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+      "artifactSha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+      "documents": [
+        {
+          "name": "Published artifact metadata",
+          "path": "texts/2c8c8a64cb600607f153552df3b5a4b7b9f1f71217212b3dd207d76eff67a341.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-common-jvm:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-common-jvm:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-jvm/2.8.7/lifecycle-common-jvm-2.8.7-sources.jar",
+      "sourceSha256": "99aa4aa1f4432d9dab6a8b07ac01c6c7eb0c0f813f4c727bc29e9e60a0059480",
+      "artifactSha256": "61c873a7327c946ec033c310bb98f3f92eeabcede0e1a5200ab8a1896483c7bf",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/3ca1358de02a93111021eeb84cf21b59e67ce937a3e65cfd5481492e04b2a2a8.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core-ktx/2.8.7/lifecycle-livedata-core-ktx-2.8.7-sources.jar",
+      "sourceSha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+      "artifactSha256": "b6e785e8532b155921310563a90fd262b5dacf6964aeea6cbbe412ac1da59460",
+      "documents": [
+        {
+          "name": "Published artifact metadata",
+          "path": "texts/a2c8332407c7d21ec081ff3c1d506b6ad2ef92d0a4f293c07348511fa97e9a7d.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-livedata-core:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-livedata-core:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.8.7/lifecycle-livedata-core-2.8.7-sources.jar",
+      "sourceSha256": "95e6cad5bc5fd8f99d082639cb4d985375e9cacfb2f6c3e7c634782f14b14e13",
+      "artifactSha256": "d786e5e6f79b8fab026f09a2d4ae3de1d72875f7645a6b7be48f1d9ab384734b",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/ce703d69da67fd1c4de12d5fd86cc14f0f9c39111ad2628a77a3c4c49d7052cd.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-livedata:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-livedata:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata/2.8.7/lifecycle-livedata-2.8.7-sources.jar",
+      "sourceSha256": "ad2bf79c0ea296ec93960bb6947a2c7dec0aa6669f5b07e8f1b39251fe592cae",
+      "artifactSha256": "703634525a67b1c6beaaab4f980dfa0bacdf7e143d0b5d51f5ac0d9404400290",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/e87851f7b89f4a8868101789d342fb3da0140518fb16b6fa5d175d5db67d4f00.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-process:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-process:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-process/2.8.7/lifecycle-process-2.8.7-sources.jar",
+      "sourceSha256": "ddbe8ab100f081cd8b899404183e0a0818436e64f1a9a7e56e2323bf28d31900",
+      "artifactSha256": "62e076a2de2d650a23bf79495419f8a4357ad8e9b28d801318d0fcdd6e35fa87",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/bb8eb3f7ab7965dae31423f96907307cd11b8e2a7cd757afa2c7fc18bce00060.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-runtime-android:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-runtime-android:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-android/2.8.7/lifecycle-runtime-android-2.8.7-sources.jar",
+      "sourceSha256": "923c07d8100cb467134319cebf9308a0bea7c4ecb96d95efb2dd821347ce835e",
+      "artifactSha256": "b8eb997dd434d70eb97cbd6d1395b6337c6771717c7acd59f11c0853f3860284",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/47a0474eb5a253f5d9dd3aaded16d9f40c686f2ba363aeca46154e363d531f87.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-compose-android/2.8.7/lifecycle-runtime-compose-android-2.8.7-sources.jar",
+      "sourceSha256": "4484938d49ee89102cea6458f3ff39d912497ae90b292d71e273d496b875e23f",
+      "artifactSha256": "80bf0a8fe9a79b93a318832bc36900f3ab8bd5931ff9ca0ecd3087100e1f07d8",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/5133dbe5b65a27be005e73b5be2e2af5c2cba65420c6a3504ff8c926323e024c.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-ktx-android/2.8.7/lifecycle-runtime-ktx-android-2.8.7-sources.jar",
+      "sourceSha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+      "artifactSha256": "b3d39c5dba5e207ef4c79d491a76500194c5ea6874157f05a15f01792c0cc4e7",
+      "documents": [
+        {
+          "name": "Published artifact metadata",
+          "path": "texts/b9ab65fe675e1384f5de313670b422a8b437d35d56bf512682efcb5dff8c53b3.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-viewmodel-android:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-viewmodel-android:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-android/2.8.7/lifecycle-viewmodel-android-2.8.7-sources.jar",
+      "sourceSha256": "97e3384e8a9292d1f68a2372e4109264ff42dbf7456b3eac068b4c2699adc1fd",
+      "artifactSha256": "e7e7043f66b077637563ff564a7fc6cee461d284a0f2485c050a2143abbd8920",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/12885321c00bc10b6c275cf58d998b374af8b64935e048ef4dad7612c4568fa4.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-compose-android/2.8.7/lifecycle-viewmodel-compose-android-2.8.7-sources.jar",
+      "sourceSha256": "3f6ecd749fdb5d694ea2d0e7fcca417d2c16c24b970ee069cd2c5187b29597ba",
+      "artifactSha256": "072532de580b03628c212388c9ce2ff066731f28031fb75ebd8505446455e5d1",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/c5ebb4780e54cb69a5b0ec9a1ac4f1d662697898e4351762e69ebe8429d1bf54.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-ktx/2.8.7/lifecycle-viewmodel-ktx-2.8.7-sources.jar",
+      "sourceSha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+      "artifactSha256": "1acebb50df2f0c07f379d5e23a28f7794f70efb2b6c834acebe8c394784ee6d4",
+      "documents": [
+        {
+          "name": "Published artifact metadata",
+          "path": "texts/8837b7bfd79251f637c28da919fcf1e526c08ad3f4eef68528aa7f7e73144a18.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate/2.8.7/lifecycle-viewmodel-savedstate-2.8.7-sources.jar",
+      "sourceSha256": "e2a94fd97d7ecc72b7716dc98995fab44be80caf426d9fdb407b2109d4f853b1",
+      "artifactSha256": "646f2a42d2884b02308fb19837089e2669835fe21ca6a5b60666d5eb94d081dd",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/3e1015bfd54b1137cfcee2f9743d9f6fe7e7d922e61b123febdfacfa71187846.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.lifecycle:lifecycle-viewmodel:2.8.7",
+      "name": "androidx.lifecycle:lifecycle-viewmodel:2.8.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel/2.8.7/lifecycle-viewmodel-2.8.7-sources.jar",
+      "sourceSha256": "f4fd0d6b5980d0b3b76229068222c00ce1946f808413ac62adae5d78cf62cde8",
+      "artifactSha256": "43d28a6c6da9c1cb72bfb5cc1b511a7937b2db8b79d52f37d0b7f14c79b090dd",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/687ee93282a977a84a6e3fdcb09c33f5fdb7f3ab80575b8f0b2a7414c0493ac2.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.loader:loader:1.0.0",
+      "name": "androidx.loader:loader:1.0.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/loader/loader/1.0.0/loader-1.0.0-sources.jar",
+      "sourceSha256": "efcbafaac8fc06bd5b162b57ac1e146d11919b79dea2202339470c931cecdc67",
+      "artifactSha256": "11f735cb3b55c458d470bed9e25254375b518b4b1bad6926783a7026db0f5025",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/768f8c7388691bf175d55d8107d3bb9cd7c64ac1f74411309d0b138fa9895cb0.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.navigation:navigation-common-ktx:2.8.5",
+      "name": "androidx.navigation:navigation-common-ktx:2.8.5",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/navigation/navigation-common-ktx/2.8.5/navigation-common-ktx-2.8.5-sources.jar",
+      "sourceSha256": "d36f5a324be55a9d2b7f8ffe5121fc3a1f9b2f6e5d6278036ccce8f785931543",
+      "artifactSha256": "07c030ba22669211acbbe454fc4756a57d8bc1fcf016c4c079988f850407958f",
+      "documents": [
+        {
+          "name": "META-INF/androidx/navigation/navigation-common-ktx/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "sources!/META-INF/androidx/navigation/navigation-common-ktx/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.navigation:navigation-common:2.8.5",
+      "name": "androidx.navigation:navigation-common:2.8.5",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/navigation/navigation-common/2.8.5/navigation-common-2.8.5-sources.jar",
+      "sourceSha256": "7889777c81b52d940cb63eb498bd00e56dd1560fcde35f5006f25d84971d385b",
+      "artifactSha256": "e583668db7b1800207a01f88e975ca738f8f226dfa2804d1a67b6efb3aa95ee5",
+      "documents": [
+        {
+          "name": "META-INF/androidx/navigation/navigation-common/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "sources!/META-INF/androidx/navigation/navigation-common/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/bfb4323aba30040eef1e7772a468be44a86d1a6d786bf2d9860847fafcb81a54.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.navigation:navigation-compose:2.8.5",
+      "name": "androidx.navigation:navigation-compose:2.8.5",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/navigation/navigation-compose/2.8.5/navigation-compose-2.8.5-sources.jar",
+      "sourceSha256": "d4a9e92c45df405a22935478eda6e96c23db33fa240c221ea863bd3b475f386e",
+      "artifactSha256": "3a8e74dcc9ba2e3c6f3c25e574e75bf4bc30cf9d9e4c7a54c5b3d275e8570333",
+      "documents": [
+        {
+          "name": "META-INF/androidx/navigation/navigation-compose/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "sources!/META-INF/androidx/navigation/navigation-compose/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/2b2a6efb7fd0ebb1c92597944c3d4268c1190b63cc928ee40d677b65f75c1bb9.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.navigation:navigation-runtime-ktx:2.8.5",
+      "name": "androidx.navigation:navigation-runtime-ktx:2.8.5",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/navigation/navigation-runtime-ktx/2.8.5/navigation-runtime-ktx-2.8.5-sources.jar",
+      "sourceSha256": "a012de5a17cdfafc06ab48be56b442fbcfa64e8459beb5017459d6f9030ede72",
+      "artifactSha256": "55f186212403e85632bf091f3abe78d16b5851b0856dcaa635efddb94773f63e",
+      "documents": [
+        {
+          "name": "META-INF/androidx/navigation/navigation-runtime-ktx/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "sources!/META-INF/androidx/navigation/navigation-runtime-ktx/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.navigation:navigation-runtime:2.8.5",
+      "name": "androidx.navigation:navigation-runtime:2.8.5",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/navigation/navigation-runtime/2.8.5/navigation-runtime-2.8.5-sources.jar",
+      "sourceSha256": "78203078f4b66bb6f2d15fbf64a4cdaf8928aeaa02567b1e59c04d791382c053",
+      "artifactSha256": "9747b791f8651c0c311c90669de66043c9ce3d7a8057606fee41ad3c3bc50f63",
+      "documents": [
+        {
+          "name": "META-INF/androidx/navigation/navigation-runtime/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "sources!/META-INF/androidx/navigation/navigation-runtime/LICENSE.txt",
+          "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt"
+        },
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/e9f6a5e26ab9df711ebc5688dee0badd80962209a0f785cd3b29856013506d23.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.profileinstaller:profileinstaller:1.3.1",
+      "name": "androidx.profileinstaller:profileinstaller:1.3.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/profileinstaller/profileinstaller/1.3.1/profileinstaller-1.3.1-sources.jar",
+      "sourceSha256": "0ff5f58d8df11e5f8254013b04386789bdb1367288e9eb74433198261fb14d95",
+      "artifactSha256": "d0e402ec31f24028a1dc7eb6a0a3f9d9635c1459392cd734396343b73d673948",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/a44fed4007737a2108a43e5fcfbd9bd7bb595ec2633799775a1661e03f1a71c6.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.resourceinspection:resourceinspection-annotation:1.0.1",
+      "name": "androidx.resourceinspection:resourceinspection-annotation:1.0.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/resourceinspection/resourceinspection-annotation/1.0.1/resourceinspection-annotation-1.0.1-sources.jar",
+      "sourceSha256": "cdca7861ae17115f8d74f9f197d1a4f8b0217ca035a3990da2e2c1ca1fa7f822",
+      "artifactSha256": "8cff870ec6fb31db48a52f4a792335b4bf8de07e03bd37823181526433ccd5cb",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/b698582c54bfdc53aace53dba7612f36ddbb0259cfddd6168604e1e0e56212ee.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.savedstate:savedstate-ktx:1.2.1",
+      "name": "androidx.savedstate:savedstate-ktx:1.2.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-ktx/1.2.1/savedstate-ktx-1.2.1-sources.jar",
+      "sourceSha256": "45f49fe9075235c62d409f2d11d795b3c7308bccb475ed43ed8312638119cc27",
+      "artifactSha256": "8553f87e7136c24ec5243560f48f1c32cba56daa77722f89589a5cafcb8f7894",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/575ee5739171b0a546eb044c10ef188f605a1e8c975a728a6072f61ed2658e94.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.savedstate:savedstate:1.2.1",
+      "name": "androidx.savedstate:savedstate:1.2.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate/1.2.1/savedstate-1.2.1-sources.jar",
+      "sourceSha256": "fd201fb9ea2d3e66262cb09bf1e33cbbe41050fcfcb96c9ce197f1780b614a73",
+      "artifactSha256": "21a7d4bcf6bdb94ad7b9283801529300b4fbb8808ca4f191e0cdce6fd8e4705a",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/643f6f43c6b731d3ce367fed1cfd0e1db45d16f6a1b5d7660cfb65054f1fab3a.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.startup:startup-runtime:1.1.1",
+      "name": "androidx.startup:startup-runtime:1.1.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1-sources.jar",
+      "sourceSha256": "53e03bc065b26b2227b5fdca6776cbfa0d1a69afb8f3c1e96c1743fa54320196",
+      "artifactSha256": "e0a6329a371262fe4c450372b70fdaf33b769ef6917094723787cfce896b1dd3",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/575ee5739171b0a546eb044c10ef188f605a1e8c975a728a6072f61ed2658e94.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.tracing:tracing-ktx:1.2.0",
+      "name": "androidx.tracing:tracing-ktx:1.2.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/tracing/tracing-ktx/1.2.0/tracing-ktx-1.2.0-sources.jar",
+      "sourceSha256": "a2998626297e803d410f3b800f04bed974def11ac9936538485a46cd4ff21c6d",
+      "artifactSha256": "c33f9cbd931e6190ca38aa09bf8a7a8a19391d4b0fb7a7605a6b59f2d42580d1",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/575ee5739171b0a546eb044c10ef188f605a1e8c975a728a6072f61ed2658e94.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.tracing:tracing:1.2.0",
+      "name": "androidx.tracing:tracing:1.2.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.2.0/tracing-1.2.0-sources.jar",
+      "sourceSha256": "3daf3a210e213f1675e6ea9ae2a9c0b9c837b42805835b65d999eca58fbddc90",
+      "artifactSha256": "6faa90390d1fdbf0adb9a99bf99de67b94c6c6f35aea9510593a9d17973736a2",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/575ee5739171b0a546eb044c10ef188f605a1e8c975a728a6072f61ed2658e94.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.vectordrawable:vectordrawable-animated:1.1.0",
+      "name": "androidx.vectordrawable:vectordrawable-animated:1.1.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/vectordrawable/vectordrawable-animated/1.1.0/vectordrawable-animated-1.1.0-sources.jar",
+      "sourceSha256": "a3880c595965c55fd1bdee0554b99c66e9c28d3311b7ce6242189fc1f554fcf1",
+      "artifactSha256": "76da2c502371d9c38054df5e2b248d00da87809ed058f3363eae87ce5e2403f8",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/e3747d5cd52b3c1010e60abcf8b23feadafd6109e894d4c2b4dc2c4f19424b81.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.vectordrawable:vectordrawable:1.1.0",
+      "name": "androidx.vectordrawable:vectordrawable:1.1.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/vectordrawable/vectordrawable/1.1.0/vectordrawable-1.1.0-sources.jar",
+      "sourceSha256": "a1ae4fccc4ab76a734c10f79adf39262517658a79084bad467c4c6f41c478187",
+      "artifactSha256": "46fd633ac01b49b7fcabc263bf098c5a8b9e9a69774d234edcca04fb02df8e26",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/2f8e6c1ad7ee04f0b7ed855515c20fc9243f360248fa4ad5c2005516df785f38.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.versionedparcelable:versionedparcelable:1.1.1",
+      "name": "androidx.versionedparcelable:versionedparcelable:1.1.1",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1-sources.jar",
+      "sourceSha256": "135016af471acf4cd9583d36ceb779710c6b46812ccaaef7c526d5d60eae6b0b",
+      "artifactSha256": "57e8d93260d18d5b9007c9eed3c64ad159de90c8609ebfc74a347cbd514535a4",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/768f8c7388691bf175d55d8107d3bb9cd7c64ac1f74411309d0b138fa9895cb0.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "androidx.viewpager:viewpager:1.0.0",
+      "name": "androidx.viewpager:viewpager:1.0.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://dl.google.com/dl/android/maven2/androidx/viewpager/viewpager/1.0.0/viewpager-1.0.0-sources.jar",
+      "sourceSha256": "d4f9a044ab8c23392b12a3f2930d5fd6b5982421a746f2f2a812e9619431fbfd",
+      "artifactSha256": "147af4e14a1984010d8f155e5e19d781f03c1d70dfed02a8e0d18428b8fc8682",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/768f8c7388691bf175d55d8107d3bb9cd7c64ac1f74411309d0b138fa9895cb0.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "com.google.auto.value:auto-value-annotations:1.6.3",
+      "name": "com.google.auto.value:auto-value-annotations:1.6.3",
+      "licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/com/google/auto/value/auto-value-annotations/1.6.3/auto-value-annotations-1.6.3-sources.jar",
+      "sourceSha256": "254d55ea959608a833fa07056710488c1f4978875f86f6a106b8d937b29b1170",
+      "artifactSha256": "0e951fee8c31f60270bc46553a8586001b7b93dbb12aec06373aa99a150392c0",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/889f9be32bd57b33b57c1c62d184c44be524e99bb786cc06591ea42b88e0ef54.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "com.google.guava:listenablefuture:1.0",
+      "name": "com.google.guava:listenablefuture:1.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0-sources.jar",
+      "sourceSha256": "3d1bd8d4a39b293612a40e547ec51d9ce34fa638d7adeae83871cdbe2923b161",
+      "artifactSha256": "e4ad7607e5c0477c6f890ef26a49cb8d1bb4dffb650bab4502afee64644e3069",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/3401916a213ab1d1518c336719bf249bdf4d6554f681f0f8653dc576550c00f8.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "com.microsoft.onnxruntime:onnxruntime-android:1.22.0",
+      "name": "com.microsoft.onnxruntime:onnxruntime-android:1.22.0",
+      "licenses": [
+        {
+          "name": "MIT License",
+          "url": "https://opensource.org/licenses/MIT"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/com/microsoft/onnxruntime/onnxruntime-android/1.22.0/onnxruntime-android-1.22.0-sources.jar",
+      "sourceSha256": "e1159010e3082fcb776de4c2c006dc4c6ebdbf19b09a03993fa01c568c3d43a6",
+      "artifactSha256": "04a4617a9c797cf49225595e45b5546081cb34c86ac817581141577d3b7dbfe2",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/47ccca02ccbb283648397c2beb0da9e198e25f8f02db5da3d172d59710159514.txt"
+        },
+        {
+          "name": "LICENSE",
+          "path": "texts/2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c.txt"
+        },
+        {
+          "name": "ThirdPartyNotices.txt",
+          "path": "texts/e9e90971a8e75a9a8ac0c6412e29c1202d079998389915aa485f46c816c3b4cc.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "com.squareup.okio:okio-jvm:3.4.0",
+      "name": "com.squareup.okio:okio-jvm:3.4.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/com/squareup/okio/okio-jvm/3.4.0/okio-jvm-3.4.0-sources.jar",
+      "sourceSha256": "724af2ce287bf9b101194df419ebbe3765debf516c6a2e26b9d67c168d902778",
+      "artifactSha256": "0139ec7a506dbbd54cad62291b019cb850534be097c8c66c1000d5fbe8edef3e",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/244e11911ee13b83d6fe13ea7e52901aa7de132c0b92ab753f9494762721dc1f.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "onnxruntime-upstream",
+      "name": "ONNX Runtime 1.22.0: license and third-party notices",
+      "scope": "bundled",
+      "licenses": [
+        {
+          "name": "MIT and upstream third-party terms"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.22.0/LICENSE",
+      "documents": [
+        {
+          "name": "LICENSE",
+          "path": "texts/2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c.txt"
+        },
+        {
+          "name": "ThirdPartyNotices.txt",
+          "path": "texts/e9e90971a8e75a9a8ac0c6412e29c1202d079998389915aa485f46c816c3b4cc.txt"
+        }
+      ]
+    },
+    {
+      "id": "org.jetbrains.kotlin:kotlin-android-extensions-runtime:1.9.22",
+      "name": "org.jetbrains.kotlin:kotlin-android-extensions-runtime:1.9.22",
+      "licenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-android-extensions-runtime/1.9.22/kotlin-android-extensions-runtime-1.9.22-sources.jar",
+      "sourceSha256": "418ea1adaaaf4537d180cc25e0b1c0d02a54fa3a38f88bd7625eb2307aa447dd",
+      "artifactSha256": "f00537c7023e604933f6a9563b1bb3b83e61fbfd2cc3d0e9900d616bab6862a4",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/bf07db813d204a4f09e1738e9d2c4755ca6c6e00dcf8fe6df35166d6d12e02da.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "org.jetbrains.kotlin:kotlin-parcelize-runtime:1.9.22",
+      "name": "org.jetbrains.kotlin:kotlin-parcelize-runtime:1.9.22",
+      "licenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-parcelize-runtime/1.9.22/kotlin-parcelize-runtime-1.9.22-sources.jar",
+      "sourceSha256": "b7cf21217b9bbfbea21dd944c163454a8592344bef5b0b92ba2fa46aa1e97660",
+      "artifactSha256": "f0077f35ec828e148ac92d0c6aa141a732b5eb7a4a391679aeefa59fa9a1a5cc",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/31995ba4664171de8438c25a965c40409ce76b01c69e3fb932e5ace3606a8309.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.0",
+      "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.0",
+      "licenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.0/kotlin-stdlib-jdk7-1.8.0-sources.jar",
+      "sourceSha256": "ea10d3e5e6e695d8a5283cbf116321acae6ba42d0bdd3eda50f7c34a26fa25cb",
+      "artifactSha256": "4c889d1d9803f5f2eb6c1592a6b7e62369ac7660c9eee15aba16fec059163666",
+      "documents": [
+        {
+          "name": "Published artifact metadata",
+          "path": "texts/55b3dd261c7ff3a07e66202c3b81454f15f640230278863d3f23ab4f1df52276.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.0",
+      "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.0",
+      "licenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.0/kotlin-stdlib-jdk8-1.8.0-sources.jar",
+      "sourceSha256": "40e9a80f6b953d12389623760d438e69914098d0c4d7053f70f90533ec041259",
+      "artifactSha256": "05b62804441b0c9a1920b6b7d5cf7329a4e24b6258478e32b1f046ca01900946",
+      "documents": [
+        {
+          "name": "Published artifact metadata",
+          "path": "texts/c49b6c9fc42eb22b2dc65fcb014c3b83e915f848f0c96297c3ba787c175642b2.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "org.jetbrains.kotlin:kotlin-stdlib:2.2.20",
+      "name": "org.jetbrains.kotlin:kotlin-stdlib:2.2.20",
+      "licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.20/kotlin-stdlib-2.2.20-sources.jar",
+      "sourceSha256": "27b9b8672ef33ae9c345b3e57d39b705560e7eca9ca2bf6485f323f612276c26",
+      "artifactSha256": "8836ccffd3585fadda9901244b20d42901d2f3cd581058d8434e2ffabcf3a3e7",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/7804a26733ac284bfa2619b1db413c5696329fd96b2ce7c7be4ccf62e9326853.txt"
+        },
+        {
+          "name": "Upstream repository license",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "source": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.20/license/LICENSE.txt"
+        },
+        {
+          "name": "Kotlin stdlib: COPYRIGHT.txt",
+          "source": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.20/license/COPYRIGHT.txt",
+          "path": "texts/8f1a1700adb5490604c6094fb137bf73f6c28d3ee554b58f3ff8ef975a79672d.txt"
+        },
+        {
+          "name": "Kotlin stdlib: third_party/gwt_license.txt",
+          "source": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.20/license/third_party/gwt_license.txt",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "name": "Kotlin stdlib: third_party/guava_license.txt",
+          "source": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.20/license/third_party/guava_license.txt",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        },
+        {
+          "name": "Kotlin stdlib: third_party/threetenbp_license.txt",
+          "source": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.20/license/third_party/threetenbp_license.txt",
+          "path": "texts/d1bc53b493a3ab387b42717ed5c4b1976a5048996f81154278100bff86d39331.txt"
+        },
+        {
+          "name": "Kotlin stdlib: third_party/boost_LICENSE.txt",
+          "source": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.20/license/third_party/boost_LICENSE.txt",
+          "path": "texts/8d8291caf1cee26d23acf3eb67c9f9a2d58f1c681b16a4fbe8cbfb9e3c0b5a9b.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0",
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.9.0/kotlinx-coroutines-android-1.9.0-sources.jar",
+      "sourceSha256": "dd4d70dbc424eb0492126446b4035821d40d255664a8a36091d357f11390bc50",
+      "artifactSha256": "bd783acd2f9738845d58380f46f45b5cde95d0cb03027d56725338b26bfc4d72",
+      "documents": [
+        {
+          "name": "Published artifact metadata",
+          "path": "texts/44b754a36bdd031af596b4af36a1df4b24d52eece6913e5d81f12f7d4d598546.txt"
+        },
+        {
+          "name": "Upstream repository license",
+          "path": "texts/b1febe6399dffb10d19d35e7663ab16300c93cb0476a94115df1cc0097a8ffd8.txt",
+          "source": "https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/1.9.0/LICENSE.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.9.0",
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.9.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.9.0/kotlinx-coroutines-core-jvm-1.9.0-sources.jar",
+      "sourceSha256": "01e0f26a274d8f2f2ae702b161bc0980cea817bfcaf66ca4944434ea7b601771",
+      "artifactSha256": "ad89c2892235e670f222d819cb3d81188143cb19a05b59df9889ae4269f5c70a",
+      "documents": [
+        {
+          "name": "Published artifact metadata",
+          "path": "texts/29a7275435059b6f6423101a29c8ecf63615388e594b3993d7e53af19bf2a8f7.txt"
+        },
+        {
+          "name": "Upstream repository license",
+          "path": "texts/b1febe6399dffb10d19d35e7663ab16300c93cb0476a94115df1cc0097a8ffd8.txt",
+          "source": "https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/1.9.0/LICENSE.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.7.3",
+      "name": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.7.3",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.7.3/kotlinx-serialization-core-jvm-1.7.3-sources.jar",
+      "sourceSha256": "d084ce9bf130919d4b899db09896531440d1e330919187c7932d7fe0fa5257b8",
+      "artifactSha256": "f0adde45864144475385cf4aa7e0b7feb27f61fcf9472665ed98cc971b06b1eb",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/1030247b55a91d1eee20789ce7c210f0e0e474e01969de7fa51327b49451db1f.txt"
+        },
+        {
+          "name": "Upstream repository license",
+          "path": "texts/c5accbbd8546e94c34aed24afe689a617627d18eed5a6c48277e48db57c23851.txt",
+          "source": "https://raw.githubusercontent.com/Kotlin/kotlinx.serialization/v1.7.3/LICENSE.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.7.3",
+      "name": "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.7.3",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.7.3/kotlinx-serialization-json-jvm-1.7.3-sources.jar",
+      "sourceSha256": "fddb3c7e3c92692769285476308dd7a39009aed1e8ae80112169d72d75a275ab",
+      "artifactSha256": "b1e9138499ed8d20375edda3f2b1c95f3103a258eff6af9edc5ea07100f2b29c",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/583e8e675234bb2ef2884a478da489ff837b9fcedbc1efe11367a885d912d6d6.txt"
+        },
+        {
+          "name": "Upstream repository license",
+          "path": "texts/c5accbbd8546e94c34aed24afe689a617627d18eed5a6c48277e48db57c23851.txt",
+          "source": "https://raw.githubusercontent.com/Kotlin/kotlinx.serialization/v1.7.3/LICENSE.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "org.jetbrains:annotations:23.0.0",
+      "name": "org.jetbrains:annotations:23.0.0",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/23.0.0/annotations-23.0.0-sources.jar",
+      "sourceSha256": "ff2309b42f7584520497bb48bc609aca04c9886cf48708f14be83f00423ec144",
+      "artifactSha256": "7b0f19724082cbfcbc66e5abea2b9bc92cf08a1ea11e191933ed43801eb3cd05",
+      "documents": [
+        {
+          "name": "Source copyright and license comments (unique verbatim blocks)",
+          "path": "texts/bafcb86cc5fb54c14f924c1e6835ab0c1b5864cfbb372a2e4b7c89972d0f37f5.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ],
+      "scope": "release, debug"
+    },
+    {
+      "id": "paddleocr",
+      "name": "PaddleOCR PP-OCRv5: models and dictionary",
+      "scope": "bundled",
+      "licenses": [
+        {
+          "name": "Apache-2.0"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/release/3.0/LICENSE",
+      "documents": [
+        {
+          "name": "LICENSE",
+          "path": "texts/3840c5c0c61c294264d2dd77b8777be6ddd90121ef4e0e64abcd22edea581d6e.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ]
+    },
+    {
+      "id": "rapidocr",
+      "name": "RapidAI / RapidOCR: model conversion and hosting",
+      "scope": "bundled",
+      "licenses": [
+        {
+          "name": "Apache-2.0"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/RapidAI/RapidOCR/main/LICENSE",
+      "documents": [
+        {
+          "name": "LICENSE",
+          "path": "texts/3e0af25fdd06aa9586ae97adb00ea927ebe5a3805ac77d2d3a81ce5f55693333.txt"
+        },
+        {
+          "name": "Apache License 2.0 (complete text)",
+          "path": "texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt"
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "file": "ch_PP-OCRv5_det_mobile.onnx",
+      "sha256": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+      "source": "https://huggingface.co/ogkalu/ppocr-v5-onnx/resolve/main/ch_PP-OCRv5_mobile_det.onnx"
+    },
+    {
+      "file": "ch_PP-OCRv5_rec_mobile.onnx",
+      "sha256": "5825fc7ebf84ae7a412be049820b4d86d77620f204a041697b0494669b1742c5",
+      "source": "https://huggingface.co/ogkalu/ppocr-v5-onnx/resolve/main/ch_PP-OCRv5_rec_mobile_infer.onnx"
+    },
+    {
+      "file": "ppocrv5_dict.txt",
+      "sha256": "d1979e9f794c464c0d2e0b70a7fe14dd978e9dc644c0e71f14158cdf8342af1b",
+      "source": "https://huggingface.co/ogkalu/ppocr-v5-onnx/resolve/main/ppocrv5_dict.txt"
+    },
+    {
+      "file": "latin_PP-OCRv5_rec_mobile.onnx",
+      "sha256": "b20bd37c168a570f583afbc8cd7925603890efbcdc000a59e22c269d160b5f5a",
+      "source": "https://huggingface.co/ogkalu/ppocr-v5-onnx/resolve/main/latin_PP-OCRv5_rec_mobile_infer.onnx"
+    },
+    {
+      "file": "ppocrv5_latin_dict.txt",
+      "sha256": "3c0a8a79b612653c25f765271714f71281e4e955962c153e272b7b8c1d2b13ff",
+      "source": "https://huggingface.co/ogkalu/ppocr-v5-onnx/resolve/main/ppocrv5_latin_dict.txt"
+    }
+  ],
+  "modelLicenseEvidence": {
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_rec_onnx",
+    "license": "Apache License 2.0"
+  }
+}

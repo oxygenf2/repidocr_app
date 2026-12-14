@@ -1,0 +1,225 @@
+<resources>
+    <!-- Simplified Chinese (zh-Hans). English defaults are in values/strings.xml. -->
+
+    <string name="nav_scan">识别</string>
+    <string name="nav_batch">批量</string>
+    <string name="nav_history">历史</string>
+
+    <string name="action_back">返回</string>
+    <string name="action_settings">设置</string>
+    <string name="action_close">关闭</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_confirm">确认</string>
+    <string name="action_retry">重试</string>
+    <string name="action_keep_editing">继续编辑</string>
+    <string name="action_discard">放弃修改</string>
+    <string name="action_dismiss">关闭</string>
+    <string name="action_open">打开结果</string>
+    <string name="action_view_all">查看全部</string>
+
+    <string name="home_headline">所见皆可取，\n文字随手留。</string>
+    <string name="home_intro">拍下眼前的内容，让文字为你所用。</string>
+    <string name="home_capture">拍照取字</string>
+    <string name="home_gallery">选择图片</string>
+    <string name="home_privacy">离线识别，图片和文字只属于你。</string>
+    <string name="home_recent">最近取字</string>
+    <string name="home_no_history">准备好留下你的第一段文字。</string>
+    <string name="home_extracted">把文字留下。</string>
+    <string name="home_engine_ready">引擎就绪 · %1$s</string>
+    <string name="home_engine_loading">引擎加载中…</string>
+    <string name="home_engine_unavailable">引擎不可用 · %1$s</string>
+    <string name="gallery_import_failed">无法打开这张图片，请重新选择。</string>
+
+    <string name="camera_title">把文字放进来</string>
+    <string name="camera_hint">将页面保持在取景框内</string>
+    <string name="camera_shutter">快门</string>
+    <string name="camera_flash">切换闪光灯</string>
+    <string name="camera_permission_title">暂时无法访问相机。</string>
+    <string name="camera_permission_info">识别照片需要相机权限。你仍可以从相册选择图片，或前往应用设置开启权限。</string>
+    <string name="camera_permission_open_settings">打开应用设置</string>
+    <string name="camera_capture_failed">拍摄失败，可以重试或改用相册图片。</string>
+
+    <string name="review_title">确认图片</string>
+    <string name="review_info">先确认方向与取字范围，再开始识别。</string>
+    <string name="review_rotate">旋转 90°</string>
+    <string name="review_crop_center">中央裁剪</string>
+    <string name="review_crop_full">完整页面</string>
+    <string name="review_recognize">开始识别</string>
+    <string name="review_retake">重新拍摄</string>
+    <string name="review_replace">更换图片</string>
+
+    <string name="recognizing_headline">正在读懂这一页。</string>
+    <string name="stage_preparing">准备图片</string>
+    <string name="stage_detecting">定位文字区域</string>
+    <string name="stage_reading">识别文字内容</string>
+    <string name="stage_running">进行中</string>
+    <string name="recognizing_cancel_title">停止本次识别？</string>
+    <string name="recognizing_cancel_info">取消请求需要等当前原生步骤结束后生效。</string>
+    <string name="recognizing_stopping">当前步骤结束后停止…</string>
+    <string name="recognizing_canceled_title">识别已取消。</string>
+    <string name="recognizing_source_retained">图片与裁剪设置已保留。</string>
+    <string name="recognizing_backend">后端：%1$s</string>
+
+    <string name="outcome_empty_title">没有找到文字。</string>
+    <string name="outcome_empty_info">试试更清晰的图片，或调整方向与裁剪范围。</string>
+    <string name="outcome_failed_title">暂时无法读懂这一页。</string>
+    <string name="outcome_failed_info">引擎返回错误，原始图片仍然保留。</string>
+    <string name="outcome_review_again">检查图片</string>
+    <string name="outcome_busy">引擎正忙，请暂停批量队列并等待当前图片完成后再开始新任务。</string>
+
+    <string name="result_headline">文字，已找到。</string>
+    <string name="result_tab_original">原图</string>
+    <string name="result_tab_text">文字</string>
+    <string name="result_tab_table">表格</string>
+    <string name="result_copy_all">复制全文</string>
+    <string name="result_export">导出</string>
+    <string name="result_share">分享文字</string>
+    <string name="result_actions">结果操作</string>
+    <string name="result_edit_text">修改文字</string>
+    <string name="result_restore_original">恢复原始文字</string>
+    <string name="result_saved_badge">已存本机</string>
+    <string name="result_session_badge">仅本次会话</string>
+    <string name="result_select_hint">点击识别框，复制对应的原始文字。</string>
+    <string name="result_selected_region">选中区域</string>
+    <string name="result_region_copy">复制原始文字块</string>
+    <string name="result_corrected_badge">已手动修改</string>
+    <string name="result_original_note">区域复制仍使用原始 OCR 文字块。</string>
+    <string name="result_blocks_meta">%1$d 个文本块 · %2$d 个字符</string>
+    <string name="result_no_table">此图片未识别出表格。</string>
+    <string name="result_open_text_tab">打开文字</string>
+    <string name="result_reset_zoom">重置缩放</string>
+    <string name="result_zoom">缩放图片</string>
+    <string name="result_history_off">本次任务未启用历史保存。</string>
+    <string name="result_characters">字符</string>
+
+    <string name="edit_title">让文字更准确。</string>
+    <string name="edit_save">保存修改</string>
+    <string name="edit_empty_note">空白修改也可保存；保存后文字复制和 TXT 导出将停用。</string>
+    <string name="edit_saved">修改已保存</string>
+    <string name="edit_dirty_title">保留你的修改？</string>
+    <string name="edit_dirty_info">当前草稿尚未保存。</string>
+
+    <string name="restore_title">恢复原始文字？</string>
+    <string name="restore_info">这会移除手动修改，原始 OCR 文字块始终保留。</string>
+    <string name="delete_record">删除历史记录</string>
+    <string name="delete_title">移除此条本地记录？</string>
+    <string name="delete_info">历史条目将被删除，当前打开的结果仍可在本次会话中查看。</string>
+    <string name="history_updated">本地历史已更新</string>
+
+    <string name="copy_preview_title">复制预览</string>
+    <string name="copy_fallback_info">当前无法访问剪贴板，请从下方选择完整文字。</string>
+    <string name="copied_prefix">已复制：</string>
+    <string name="export_title">把文字带走。</string>
+    <string name="export_txt">纯文本 (.txt)</string>
+    <string name="export_json">结构化数据 (.json)</string>
+    <string name="export_failed">导出失败，可以换个位置重试。</string>
+    <string name="export_saved">已导出</string>
+
+    <string name="batch_headline">一叠图片，\n一处取字。</string>
+    <string name="batch_processed">已处理</string>
+    <string name="batch_done">已完成</string>
+    <string name="batch_failed">失败</string>
+    <string name="batch_no_text">无文字</string>
+    <string name="batch_waiting">等待中</string>
+    <string name="batch_canceled">已取消</string>
+    <string name="batch_start">开始队列</string>
+    <string name="batch_pause">完成当前后暂停</string>
+    <string name="batch_resume">继续队列</string>
+    <string name="batch_paused">已暂停</string>
+    <string name="batch_pause_requested">当前图片完成后，队列将暂停。</string>
+    <string name="batch_running">进行中</string>
+    <string name="batch_finished">队列已完成</string>
+    <string name="batch_idle">准备好即可开始</string>
+    <string name="batch_add">添加图片</string>
+    <string name="batch_remove">移除等待项</string>
+    <string name="batch_empty">添加几张图片，开始批量取字。</string>
+    <string name="batch_added">图片已加入队列</string>
+    <string name="batch_stage">%1$s · %2$s</string>
+
+    <string name="history_headline">字字可回看，\n全部在本机。</string>
+    <string name="history_search_hint">搜索识别过的文字</string>
+    <string name="history_filter_all">全部</string>
+    <string name="history_filter_photos">拍照</string>
+    <string name="history_filter_imports">导入</string>
+    <string name="history_no_matches">没有匹配记录，试试其他关键词。</string>
+    <string name="history_clear_search">清除搜索</string>
+    <string name="history_read_failed">无法刷新历史，已加载的记录仍然保留。</string>
+    <string name="history_retry_read">重新加载</string>
+    <string name="history_clear">清空历史</string>
+    <string name="history_clear_title">清空本地历史？</string>
+    <string name="history_clear_info">仅删除历史条目及快照，不影响进行中的任务和队列。</string>
+    <string name="history_today">今天</string>
+    <string name="history_yesterday">昨天</string>
+    <string name="history_earlier">更早</string>
+    <string name="history_records">%1$d 条记录</string>
+    <string name="history_source_camera">拍照</string>
+    <string name="history_source_import">导入</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_appearance">外观</string>
+    <string name="settings_theme">主题</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">纸白</string>
+    <string name="theme_dark">石墨</string>
+    <string name="settings_language">界面语言</string>
+    <string name="language_device">跟随设备语言</string>
+    <string name="language_en">English</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_zh_hant">繁體中文</string>
+    <string name="language_fr">Français</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_ja">日本語</string>
+    <string name="settings_data">你的数据</string>
+    <string name="settings_save_history">保存后续识别结果</string>
+    <string name="settings_save_history_info">对后续任务生效，已有历史不会被删除。</string>
+    <string name="settings_engine">文字识别</string>
+    <string name="settings_backend">推理后端卸载</string>
+    <string name="backend_auto">Auto</string>
+    <string name="backend_cpu">CPU</string>
+    <string name="backend_xnnpack">XNNPACK</string>
+    <string name="backend_nnapi">NNAPI（GPU/NPU）</string>
+    <string name="backend_nnapi_short">NNAPI</string>
+    <string name="backend_detection">文字检测</string>
+    <string name="backend_recognition">文字识别</string>
+    <string name="settings_backend_info">Auto 会依次探测 NNAPI、XNNPACK、CPU，失败时自动回退。检测与识别可以选择不同的后端。</string>
+    <string name="settings_backend_effective">当前生效 —— 检测：%1$s · 识别：%2$s</string>
+    <string name="settings_backend_probing">正在探测后端…</string>
+    <string name="settings_backend_probe_failed">探测失败：%1$s</string>
+    <string name="settings_engine_info">PP-OCRv5（ONNX，离线）· ONNX Runtime 推理 · C++ 原生前处理与后处理。加速选项仅在设备验证后开放。</string>
+    <string name="settings_missing_models">模型缺失。重新安装应用即可恢复内置模型。</string>
+    <string name="settings_about">关于 RepidOcr</string>
+    <string name="settings_about_info">Field Notes · 离线 OCR。原创代码与文档采用 AGPL-3.0-only 许可，详情请查看「许可与条款」。</string>
+    <string name="settings_apply">应用</string>
+    <string name="settings_applied">设置已应用</string>
+
+    <!-- Licenses and terms -->
+    <string name="license_title">许可与条款</string>
+    <string name="license_project_title">项目许可证</string>
+    <string name="license_project_info">RepidOcr Android 的原创代码与文档采用 GNU Affero 通用公共许可证，仅限第 3 版（AGPL-3.0-only）。完整英文许可证附于下方，可离线阅读。</string>
+    <string name="license_rights_title">使用、修改与再分发</string>
+    <string name="license_rights_info">你可以依照 AGPL-3.0-only 的条款使用、研究、修改和再分发本软件。分发许可证涵盖的软件时，须保留规定的声明，并按许可证要求提供对应源代码。如果你修改了程序，且用户通过网络与其远程交互，第 13 条要求向这些用户提供获取该修改版本对应源代码的机会。</string>
+    <string name="license_warranty_title">担保与识别结果</string>
+    <string name="license_warranty_info">在适用法律允许的范围内，本软件不提供担保。担保免责声明与责任限制详见许可证第 15–17 条。OCR 可能产生错误或遗漏；在依赖或分享识别结果前，请对照原图核实。</string>
+    <string name="license_third_party_title">第三方组件与模型</string>
+    <string name="license_third_party_info">第三方组件保留各自的许可证与声明。内置清单提供依赖版本、版权声明与许可全文，包括 ONNX Runtime 的第三方声明和 Android 原生运行库声明。PP-OCRv5 模型与词典由 PaddleOCR 提供，经 RapidAI/RapidOCR 托管，采用 Apache-2.0 许可。</string>
+    <string name="license_third_party_open">阅读第三方许可</string>
+    <string name="license_third_party_catalog_title">第三方许可</string>
+    <string name="license_third_party_catalog_info">选择组件，离线阅读其许可证与声明。清单涵盖实际解析的发布版依赖、额外的调试版依赖、OCR 模型与词典以及原生运行库声明。上游法律文本保留原始语言。ONNX Runtime 和 NDK 声明合集也包含上游其他构建配置使用的组件。</string>
+    <string name="license_scope_debug">仅调试版包含</string>
+    <string name="license_scope_bundled">发布版与调试版均包含</string>
+    <string name="license_notices_title">许可证与声明</string>
+    <string name="license_summary_note">以上内容为摘要，项目许可条款以附载的完整 GNU AGPL 第 3 版为准。所有应用语言下均展示英文许可证原文。</string>
+    <string name="license_show_full_text">阅读完整 GNU AGPL 第 3 版</string>
+    <string name="license_hide_full_text">收起完整许可证</string>
+    <string name="license_loading">正在加载许可证…</string>
+    <string name="license_load_failed">无法加载内置许可证，请关闭本页后重试。</string>
+
+    <string name="picker_title">选择示例图片</string>
+    <string name="picker_info">单张进入确认页；多张加入批量队列，点击开始后识别。</string>
+    <string name="picker_use">使用所选图片（%1$d）</string>
+
+    <string name="cd_logo">RepidOcr 标志</string>
+    <string name="cd_snapshot">结果快照</string>
+    <string name="cd_region">%1$s</string>
+    <string name="snackbar_session_only">仅本次会话</string>
+</resources>

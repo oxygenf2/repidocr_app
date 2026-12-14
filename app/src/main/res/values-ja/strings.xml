@@ -1,0 +1,225 @@
+<resources>
+    <!-- Japanese (ja). English defaults are in values/strings.xml. -->
+
+    <string name="nav_scan">認識</string>
+    <string name="nav_batch">バッチ</string>
+    <string name="nav_history">履歴</string>
+
+    <string name="action_back">戻る</string>
+    <string name="action_settings">設定</string>
+    <string name="action_close">閉じる</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_confirm">確認</string>
+    <string name="action_retry">再試行</string>
+    <string name="action_keep_editing">編集を続ける</string>
+    <string name="action_discard">変更を破棄</string>
+    <string name="action_dismiss">閉じる</string>
+    <string name="action_open">結果を開く</string>
+    <string name="action_view_all">すべて表示</string>
+
+    <string name="home_headline">良い言葉を。\nどこでも。</string>
+    <string name="home_intro">見たものを、使えるテキストに変えます。</string>
+    <string name="home_capture">写真を撮る</string>
+    <string name="home_gallery">画像を選ぶ</string>
+    <string name="home_privacy">オフラインで動作。画像はあなただけのもの。</string>
+    <string name="home_recent">最近の文字</string>
+    <string name="home_no_history">最初の言葉を残す準備ができました。</string>
+    <string name="home_extracted">言葉を残しました。</string>
+    <string name="home_engine_ready">エンジン準備完了 · %1$s</string>
+    <string name="home_engine_loading">エンジンを読み込み中…</string>
+    <string name="home_engine_unavailable">エンジンを利用できません · %1$s</string>
+    <string name="gallery_import_failed">この画像を開けませんでした。別の画像を選んでやり直してください。</string>
+
+    <string name="camera_title">言葉を見つける</string>
+    <string name="camera_hint">ページをフレーム内に収めてください</string>
+    <string name="camera_shutter">シャッター</string>
+    <string name="camera_flash">フラッシュを切り替え</string>
+    <string name="camera_permission_title">カメラにアクセスできません。</string>
+    <string name="camera_permission_info">写真を認識するにはカメラが必要です。ギャラリーから画像を選ぶか、アプリ設定で権限を許可できます。</string>
+    <string name="camera_permission_open_settings">アプリ設定を開く</string>
+    <string name="camera_capture_failed">撮影に失敗しました。再試行するか、画像を選択できます。</string>
+
+    <string name="review_title">画像を確認</string>
+    <string name="review_info">認識の前に、向きと範囲を確認してください。</string>
+    <string name="review_rotate">90°回転</string>
+    <string name="review_crop_center">中央切り抜き</string>
+    <string name="review_crop_full">ページ全体</string>
+    <string name="review_recognize">認識する</string>
+    <string name="review_retake">撮り直す</string>
+    <string name="review_replace">別の画像を選ぶ</string>
+
+    <string name="recognizing_headline">ページを読み取っています。</string>
+    <string name="stage_preparing">画像を準備</string>
+    <string name="stage_detecting">文字領域を検出</string>
+    <string name="stage_reading">テキストを読み取る</string>
+    <string name="stage_running">実行中</string>
+    <string name="recognizing_cancel_title">認識を停止しますか？</string>
+    <string name="recognizing_cancel_info">実行中のネイティブ処理が終わってから、キャンセルが反映されます。</string>
+    <string name="recognizing_stopping">現在のステップの後に停止します…</string>
+    <string name="recognizing_canceled_title">認識をキャンセルしました。</string>
+    <string name="recognizing_source_retained">元の画像と切り抜き設定は保持されます。</string>
+    <string name="recognizing_backend">バックエンド：%1$s</string>
+
+    <string name="outcome_empty_title">文字が見つかりません。</string>
+    <string name="outcome_empty_info">より鮮明な画像、別の切り抜き、別の向きを試してください。</string>
+    <string name="outcome_failed_title">このページを読み取れませんでした。</string>
+    <string name="outcome_failed_info">エンジンがエラーを返しました。元の画像は残っています。</string>
+    <string name="outcome_review_again">画像を確認</string>
+    <string name="outcome_busy">エンジンが使用中です。バッチを一時停止し、現在の項目が終わってから新しいジョブを開始してください。</string>
+
+    <string name="result_headline">言葉が見つかりました。</string>
+    <string name="result_tab_original">画像</string>
+    <string name="result_tab_text">テキスト</string>
+    <string name="result_tab_table">表</string>
+    <string name="result_copy_all">すべてコピー</string>
+    <string name="result_export">エクスポート</string>
+    <string name="result_share">テキストを共有</string>
+    <string name="result_actions">結果の操作</string>
+    <string name="result_edit_text">テキストを編集</string>
+    <string name="result_restore_original">元のテキストに戻す</string>
+    <string name="result_saved_badge">ローカルに保存済み</string>
+    <string name="result_session_badge">このセッションのみ</string>
+    <string name="result_select_hint">領域をタップすると、その元のテキストをコピーします。</string>
+    <string name="result_selected_region">選択した領域</string>
+    <string name="result_region_copy">元のブロックをコピー</string>
+    <string name="result_corrected_badge">手動修正済み</string>
+    <string name="result_original_note">領域コピーには元の OCR ブロックを使用します。</string>
+    <string name="result_blocks_meta">%1$d 個のテキストブロック · %2$d 文字</string>
+    <string name="result_no_table">この画像から表は見つかりませんでした。</string>
+    <string name="result_open_text_tab">テキストを開く</string>
+    <string name="result_reset_zoom">ズームをリセット</string>
+    <string name="result_zoom">画像を拡大</string>
+    <string name="result_history_off">このジョブでは履歴が無効です。</string>
+    <string name="result_characters">文字</string>
+
+    <string name="edit_title">言葉を正しく。</string>
+    <string name="edit_save">修正を保存</string>
+    <string name="edit_empty_note">空のまま保存することもできます。保存すると、テキストのコピーと TXT エクスポートは無効になります。</string>
+    <string name="edit_saved">修正を保存しました</string>
+    <string name="edit_dirty_title">変更を保持しますか？</string>
+    <string name="edit_dirty_info">現在の下書きは保存されていません。</string>
+
+    <string name="restore_title">元のテキストに戻しますか？</string>
+    <string name="restore_info">手動修正が削除されます。元の OCR ブロックは保持されます。</string>
+    <string name="delete_record">履歴レコードを削除</string>
+    <string name="delete_title">このローカルレコードを削除しますか？</string>
+    <string name="delete_info">アーカイブ項目が削除されます。開いている結果はこのセッションでは引き続き表示できます。</string>
+    <string name="history_updated">ローカル履歴を更新しました</string>
+
+    <string name="copy_preview_title">コピーのプレビュー</string>
+    <string name="copy_fallback_info">クリップボードを利用できません。以下から全文を選択してください。</string>
+    <string name="copied_prefix">コピーしました：</string>
+    <string name="export_title">言葉を持ち歩こう。</string>
+    <string name="export_txt">プレーンテキスト (.txt)</string>
+    <string name="export_json">構造化データ (.json)</string>
+    <string name="export_failed">エクスポートに失敗しました。別の場所を試せます。</string>
+    <string name="export_saved">エクスポートしました</string>
+
+    <string name="batch_headline">ひとつのキューで。\n何ページでも。</string>
+    <string name="batch_processed">処理済み</string>
+    <string name="batch_done">完了</string>
+    <string name="batch_failed">失敗</string>
+    <string name="batch_no_text">テキストなし</string>
+    <string name="batch_waiting">待機中</string>
+    <string name="batch_canceled">キャンセル済み</string>
+    <string name="batch_start">キューを開始</string>
+    <string name="batch_pause">現在の項目の後に一時停止</string>
+    <string name="batch_resume">キューを再開</string>
+    <string name="batch_paused">一時停止中</string>
+    <string name="batch_pause_requested">現在の画像の完了後に一時停止します。</string>
+    <string name="batch_running">実行中</string>
+    <string name="batch_finished">キューが完了しました</string>
+    <string name="batch_idle">準備ができたら開始</string>
+    <string name="batch_add">画像を追加</string>
+    <string name="batch_remove">待機中の項目を削除</string>
+    <string name="batch_empty">ページをいくつか追加して始めましょう。</string>
+    <string name="batch_added">画像をキューに追加しました</string>
+    <string name="batch_stage">%1$s · %2$s</string>
+
+    <string name="history_headline">小さなアーカイブ。\nすべてあなたのもの。</string>
+    <string name="history_search_hint">認識したテキストを検索</string>
+    <string name="history_filter_all">すべて</string>
+    <string name="history_filter_photos">写真</string>
+    <string name="history_filter_imports">インポート</string>
+    <string name="history_no_matches">一致するレコードがありません。別の語で試してください。</string>
+    <string name="history_clear_search">検索をクリア</string>
+    <string name="history_read_failed">履歴を更新できませんでした。読み込み済みのレコードは保持されています。</string>
+    <string name="history_retry_read">読み込みを再試行</string>
+    <string name="history_clear">履歴を消去</string>
+    <string name="history_clear_title">ローカル履歴を消去しますか？</string>
+    <string name="history_clear_info">アーカイブ項目とスナップショットのみが削除されます。実行中のジョブとキューはそのままです。</string>
+    <string name="history_today">今日</string>
+    <string name="history_yesterday">昨日</string>
+    <string name="history_earlier">それより前</string>
+    <string name="history_records">%1$d 件のレコード</string>
+    <string name="history_source_camera">写真</string>
+    <string name="history_source_import">インポート</string>
+
+    <string name="settings_title">設定</string>
+    <string name="settings_appearance">外観</string>
+    <string name="settings_theme">テーマ</string>
+    <string name="theme_system">システムに従う</string>
+    <string name="theme_light">ペーパー</string>
+    <string name="theme_dark">グラファイト</string>
+    <string name="settings_language">アプリの言語</string>
+    <string name="language_device">端末の言語に従う</string>
+    <string name="language_en">English</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_zh_hant">繁體中文</string>
+    <string name="language_fr">Français</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_ja">日本語</string>
+    <string name="settings_data">あなたのデータ</string>
+    <string name="settings_save_history">今後の結果を保存</string>
+    <string name="settings_save_history_info">今後のジョブに適用されます。既存の履歴は保持されます。</string>
+    <string name="settings_engine">認識</string>
+    <string name="settings_backend">推論のオフロード</string>
+    <string name="backend_auto">Auto</string>
+    <string name="backend_cpu">CPU</string>
+    <string name="backend_xnnpack">XNNPACK</string>
+    <string name="backend_nnapi">NNAPI（GPU/NPU）</string>
+    <string name="backend_nnapi_short">NNAPI</string>
+    <string name="backend_detection">文字検出</string>
+    <string name="backend_recognition">文字認識</string>
+    <string name="settings_backend_info">Auto は NNAPI → XNNPACK → CPU の順に試し、失敗時はフォールバックします。検出と認識に異なるバックエンドを指定できます。</string>
+    <string name="settings_backend_effective">適用中 — 検出：%1$s · 認識：%2$s</string>
+    <string name="settings_backend_probing">バックエンドを確認中…</string>
+    <string name="settings_backend_probe_failed">確認に失敗：%1$s</string>
+    <string name="settings_engine_info">PP-OCRv5（ONNX・オフライン）を ONNX Runtime で実行。前後処理は C++ ネイティブ。アクセラレーションは端末での検証後に表示されます。</string>
+    <string name="settings_missing_models">モデルが見つかりません。アプリを再インストールすると、同梱モデルが復元されます。</string>
+    <string name="settings_about">RepidOcr について</string>
+    <string name="settings_about_info">Field Notes · オフライン OCR。オリジナルのコードとドキュメントは AGPL-3.0-only。詳しくは「ライセンスと規約」をご覧ください。</string>
+    <string name="settings_apply">適用</string>
+    <string name="settings_applied">設定を適用しました</string>
+
+    <!-- Licenses and terms -->
+    <string name="license_title">ライセンスと規約</string>
+    <string name="license_project_title">プロジェクトライセンス</string>
+    <string name="license_project_info">RepidOcr Android のオリジナルコードとドキュメントは、GNU Affero General Public License 第 3 版のみ（AGPL-3.0-only）で提供されます。完全な英語のライセンス本文を以下に同梱し、オフラインで読めます。</string>
+    <string name="license_rights_title">利用・改変・再配布</string>
+    <string name="license_rights_info">AGPL-3.0-only の条件に従い、本ソフトウェアを利用・調査・改変・再配布できます。対象ソフトウェアを頒布する際は、必要な通知を保持し、ライセンスが求める対応ソースコードを提供してください。プログラムを改変し、利用者がネットワーク経由で遠隔操作できるようにした場合は、第 13 条により、その改変版の対応ソースコードを利用者に提供する必要があります。</string>
+    <string name="license_warranty_title">保証と認識結果</string>
+    <string name="license_warranty_info">適用される法律で認められる範囲で、本ソフトウェアは無保証で提供されます。保証の否認と責任の制限はライセンスの第 15〜17 条に定められています。OCR は誤認識や文字の抜けを起こす可能性があります。信頼したり共有したりする前に、必ず原文と照合してください。</string>
+    <string name="license_third_party_title">サードパーティのコンポーネントとモデル</string>
+    <string name="license_third_party_info">サードパーティのコンポーネントは、それぞれ独自のライセンスと通知を保持します。同梱カタログには、依存関係のバージョン、著作権表示、完全なライセンス文（ONNX Runtime のサードパーティ通知や Android ネイティブランタイムの通知を含む）が記録されています。PP-OCRv5 のモデルと辞書は PaddleOCR が提供し、RapidAI/RapidOCR が Apache-2.0 でホストしています。</string>
+    <string name="license_third_party_open">サードパーティライセンスを読む</string>
+    <string name="license_third_party_catalog_title">サードパーティライセンス</string>
+    <string name="license_third_party_catalog_info">コンポーネントを選択すると、そのライセンスと通知をオフラインで読めます。カタログは、解決済みのリリース依存関係、追加のデバッグ依存関係、OCR モデルと辞書、ネイティブランタイムの通知を対象とします。上流の法的文書は原文の言語のまま保持されます。ONNX Runtime と NDK の通知コレクションには、他の上流ビルド構成で使われるコンポーネントも記述されています。</string>
+    <string name="license_scope_debug">デバッグビルドのみ</string>
+    <string name="license_scope_bundled">リリースビルドとデバッグビルドの両方に同梱</string>
+    <string name="license_notices_title">ライセンスと通知</string>
+    <string name="license_summary_note">上記は要約です。プロジェクトのライセンス条件は、以下の完全な GNU AGPL v3 に定められています。英語のライセンスはすべてのアプリ言語で表示されます。</string>
+    <string name="license_show_full_text">完全な GNU AGPL v3 を読む</string>
+    <string name="license_hide_full_text">完全なライセンスを隠す</string>
+    <string name="license_loading">ライセンスを読み込み中…</string>
+    <string name="license_load_failed">同梱ライセンスを読み込めませんでした。このページを閉じて再試行してください。</string>
+
+    <string name="picker_title">サンプルを選ぶ</string>
+    <string name="picker_info">1 枚なら確認画面が開きます。複数枚はバッチで待機し、開始をタップすると認識します。</string>
+    <string name="picker_use">選択を使用（%1$d）</string>
+
+    <string name="cd_logo">RepidOcr ロゴ</string>
+    <string name="cd_snapshot">結果のスナップショット</string>
+    <string name="cd_region">%1$s</string>
+    <string name="snackbar_session_only">このセッションのみ</string>
+</resources>

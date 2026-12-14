@@ -1,0 +1,5 @@
+androidx.collection:collection-ktx:1.4.4
+
+Published license: The Apache Software License, Version 2.0
+Source archive: https://dl.google.com/dl/android/maven2/androidx/collection/collection-ktx/1.4.4/collection-ktx-1.4.4-sources.jar
+This source archive contains no separate license or copyright notices.

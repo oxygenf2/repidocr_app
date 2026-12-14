@@ -1,0 +1,225 @@
+<resources>
+    <!-- German (de). English defaults are in values/strings.xml. -->
+
+    <string name="nav_scan">Erkennen</string>
+    <string name="nav_batch">Stapel</string>
+    <string name="nav_history">Verlauf</string>
+
+    <string name="action_back">Zurück</string>
+    <string name="action_settings">Einstellungen</string>
+    <string name="action_close">Schließen</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_confirm">Bestätigen</string>
+    <string name="action_retry">Erneut versuchen</string>
+    <string name="action_keep_editing">Weiter bearbeiten</string>
+    <string name="action_discard">Änderungen verwerfen</string>
+    <string name="action_dismiss">Schließen</string>
+    <string name="action_open">Ergebnis öffnen</string>
+    <string name="action_view_all">Alle anzeigen</string>
+
+    <string name="home_headline">Gute Wörter.\nÜberall.</string>
+    <string name="home_intro">Machen Sie aus dem Gesehenen brauchbaren Text.</string>
+    <string name="home_capture">Foto aufnehmen</string>
+    <string name="home_gallery">Bild auswählen</string>
+    <string name="home_privacy">Offline von Grund auf. Ihre Bilder bleiben Ihre.</string>
+    <string name="home_recent">Ihre Neuesten</string>
+    <string name="home_no_history">Ihr Archiv wartet auf seine ersten Worte.</string>
+    <string name="home_extracted">Wörter, bewahrt.</string>
+    <string name="home_engine_ready">Engine bereit · %1$s</string>
+    <string name="home_engine_loading">Engine wird geladen…</string>
+    <string name="home_engine_unavailable">Engine nicht verfügbar · %1$s</string>
+    <string name="gallery_import_failed">Dieses Bild ließ sich nicht öffnen. Wählen Sie ein anderes Bild und versuchen Sie es erneut.</string>
+
+    <string name="camera_title">Finden Sie Ihre Wörter</string>
+    <string name="camera_hint">Halten Sie die Seite im Rahmen</string>
+    <string name="camera_shutter">Auslöser</string>
+    <string name="camera_flash">Blitz umschalten</string>
+    <string name="camera_permission_title">Der Kamerazugriff ist nicht verfügbar.</string>
+    <string name="camera_permission_info">Zum Erkennen eines Fotos wird die Kamera benötigt. Sie können weiterhin ein Bild aus der Galerie wählen oder die App-Einstellungen öffnen, um die Berechtigung zu erteilen.</string>
+    <string name="camera_permission_open_settings">App-Einstellungen öffnen</string>
+    <string name="camera_capture_failed">Aufnahme fehlgeschlagen. Sie können es erneut versuchen oder ein Bild auswählen.</string>
+
+    <string name="review_title">Bild prüfen</string>
+    <string name="review_info">Prüfen Sie Ausrichtung und Ausschnitt vor der Erkennung.</string>
+    <string name="review_rotate">Um 90° drehen</string>
+    <string name="review_crop_center">Mittiger Zuschnitt</string>
+    <string name="review_crop_full">Ganze Seite</string>
+    <string name="review_recognize">Erkennen</string>
+    <string name="review_retake">Neu aufnehmen</string>
+    <string name="review_replace">Anderes Bild wählen</string>
+
+    <string name="recognizing_headline">Die Seite wird gelesen.</string>
+    <string name="stage_preparing">Bild vorbereiten</string>
+    <string name="stage_detecting">Textbereiche finden</string>
+    <string name="stage_reading">Text lesen</string>
+    <string name="stage_running">Läuft</string>
+    <string name="recognizing_cancel_title">Erkennung stoppen?</string>
+    <string name="recognizing_cancel_info">Der laufende native Schritt kann noch ablaufen, bevor der Abbruch wirksam wird.</string>
+    <string name="recognizing_stopping">Stopp nach dem aktuellen Schritt…</string>
+    <string name="recognizing_canceled_title">Erkennung abgebrochen.</string>
+    <string name="recognizing_source_retained">Quelle und Ausschnitt bleiben erhalten.</string>
+    <string name="recognizing_backend">Backend: %1$s</string>
+
+    <string name="outcome_empty_title">Keine Wörter gefunden.</string>
+    <string name="outcome_empty_info">Versuchen Sie ein schärferes Bild, einen anderen Ausschnitt oder eine andere Ausrichtung.</string>
+    <string name="outcome_failed_title">Diese Seite ließ sich nicht lesen.</string>
+    <string name="outcome_failed_info">Die Engine meldete einen Fehler. Ihr Bild bleibt verfügbar.</string>
+    <string name="outcome_review_again">Bild prüfen</string>
+    <string name="outcome_busy">Die Engine ist beschäftigt. Pausieren Sie den Stapel und warten Sie auf das aktuelle Element, bevor Sie einen neuen Auftrag starten.</string>
+
+    <string name="result_headline">Wörter, gefunden.</string>
+    <string name="result_tab_original">Bild</string>
+    <string name="result_tab_text">Text</string>
+    <string name="result_tab_table">Tabelle</string>
+    <string name="result_copy_all">Alles kopieren</string>
+    <string name="result_export">Exportieren</string>
+    <string name="result_share">Text teilen</string>
+    <string name="result_actions">Ergebnisaktionen</string>
+    <string name="result_edit_text">Text bearbeiten</string>
+    <string name="result_restore_original">Originaltext wiederherstellen</string>
+    <string name="result_saved_badge">Lokal gespeichert</string>
+    <string name="result_session_badge">Nur Sitzung</string>
+    <string name="result_select_hint">Tippen Sie auf eine Region, um ihren Originaltext zu kopieren.</string>
+    <string name="result_selected_region">Ausgewählte Region</string>
+    <string name="result_region_copy">Originalblock kopieren</string>
+    <string name="result_corrected_badge">Manuell korrigiert</string>
+    <string name="result_original_note">Das Kopieren nach Regionen verwendet die ursprünglichen OCR-Blöcke.</string>
+    <string name="result_blocks_meta">%1$d Textblöcke · %2$d Zeichen</string>
+    <string name="result_no_table">In diesem Bild wurde keine Tabelle gefunden.</string>
+    <string name="result_open_text_tab">Text öffnen</string>
+    <string name="result_reset_zoom">Zoom zurücksetzen</string>
+    <string name="result_zoom">Bild zoomen</string>
+    <string name="result_history_off">Der Verlauf ist für diesen Auftrag deaktiviert.</string>
+    <string name="result_characters">Zeichen</string>
+
+    <string name="edit_title">Bringen Sie die Wörter ins Reine.</string>
+    <string name="edit_save">Korrektur speichern</string>
+    <string name="edit_empty_note">Eine leere Korrektur ist gewollt; Textkopie und Export bleiben deaktiviert.</string>
+    <string name="edit_saved">Korrektur gespeichert</string>
+    <string name="edit_dirty_title">Änderungen behalten?</string>
+    <string name="edit_dirty_info">Der aktuelle Entwurf wurde nicht gespeichert.</string>
+
+    <string name="restore_title">Originaltext wiederherstellen?</string>
+    <string name="restore_info">Damit wird die manuelle Korrektur entfernt. Die ursprünglichen OCR-Blöcke bleiben erhalten.</string>
+    <string name="delete_record">Verlaufseintrag löschen</string>
+    <string name="delete_title">Diesen lokalen Eintrag entfernen?</string>
+    <string name="delete_info">Der Archiveintrag wird entfernt. Das geöffnete Ergebnis bleibt für diese Sitzung verfügbar.</string>
+    <string name="history_updated">Lokaler Verlauf aktualisiert</string>
+
+    <string name="copy_preview_title">Kopiervorschau</string>
+    <string name="copy_fallback_info">Die Zwischenablage ist nicht verfügbar. Wählen Sie unten den vollständigen Text.</string>
+    <string name="copied_prefix">Kopiert:</string>
+    <string name="export_title">Nehmen Sie die Wörter mit.</string>
+    <string name="export_txt">Klartext (.txt)</string>
+    <string name="export_json">Strukturierte Daten (.json)</string>
+    <string name="export_failed">Export fehlgeschlagen. Versuchen Sie einen anderen Speicherort.</string>
+    <string name="export_saved">Exportiert</string>
+
+    <string name="batch_headline">Eine Warteschlange.\nViele Seiten.</string>
+    <string name="batch_processed">verarbeitet</string>
+    <string name="batch_done">Fertig</string>
+    <string name="batch_failed">Fehlgeschlagen</string>
+    <string name="batch_no_text">Kein Text</string>
+    <string name="batch_waiting">Wartet</string>
+    <string name="batch_canceled">Abgebrochen</string>
+    <string name="batch_start">Warteschlange starten</string>
+    <string name="batch_pause">Nach dem aktuellen pausieren</string>
+    <string name="batch_resume">Warteschlange fortsetzen</string>
+    <string name="batch_paused">Pausiert</string>
+    <string name="batch_pause_requested">Das aktuelle Bild wird vor der Pause fertig.</string>
+    <string name="batch_running">Läuft</string>
+    <string name="batch_finished">Warteschlange fertig</string>
+    <string name="batch_idle">Bereit, wenn Sie es sind</string>
+    <string name="batch_add">Bilder hinzufügen</string>
+    <string name="batch_remove">Wartendes Element entfernen</string>
+    <string name="batch_empty">Fügen Sie einige Seiten hinzu, um zu beginnen.</string>
+    <string name="batch_added">Bilder zur Warteschlange hinzugefügt</string>
+    <string name="batch_stage">%1$s · %2$s</string>
+
+    <string name="history_headline">Ein kleines Archiv.\nGanz Ihres.</string>
+    <string name="history_search_hint">Erkannten Text durchsuchen</string>
+    <string name="history_filter_all">Alle</string>
+    <string name="history_filter_photos">Fotos</string>
+    <string name="history_filter_imports">Importe</string>
+    <string name="history_no_matches">Keine passenden Einträge. Versuchen Sie ein anderes Wort.</string>
+    <string name="history_clear_search">Suche löschen</string>
+    <string name="history_read_failed">Der Verlauf ließ sich nicht aktualisieren. Bereits geladene Einträge bleiben erhalten.</string>
+    <string name="history_retry_read">Laden wiederholen</string>
+    <string name="history_clear">Verlauf löschen</string>
+    <string name="history_clear_title">Lokalen Verlauf löschen?</string>
+    <string name="history_clear_info">Nur Archiveinträge und ihre Schnappschüsse werden entfernt. Aktive Aufträge und Warteschlangen bleiben.</string>
+    <string name="history_today">Heute</string>
+    <string name="history_yesterday">Gestern</string>
+    <string name="history_earlier">Früher</string>
+    <string name="history_records">%1$d Einträge</string>
+    <string name="history_source_camera">Fotos</string>
+    <string name="history_source_import">Importe</string>
+
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_appearance">Erscheinungsbild</string>
+    <string name="settings_theme">Design</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Papier</string>
+    <string name="theme_dark">Graphit</string>
+    <string name="settings_language">App-Sprache</string>
+    <string name="language_device">Gerätesprache</string>
+    <string name="language_en">English</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_zh_hant">繁體中文</string>
+    <string name="language_fr">Français</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_ja">日本語</string>
+    <string name="settings_data">Ihre Daten</string>
+    <string name="settings_save_history">Künftige Ergebnisse speichern</string>
+    <string name="settings_save_history_info">Gilt für künftige Aufträge. Bestehender Verlauf bleibt erhalten.</string>
+    <string name="settings_engine">Erkennung</string>
+    <string name="settings_backend">Inferenz-Beschleunigung</string>
+    <string name="backend_auto">Auto</string>
+    <string name="backend_cpu">CPU</string>
+    <string name="backend_xnnpack">XNNPACK</string>
+    <string name="backend_nnapi">NNAPI (GPU/NPU)</string>
+    <string name="backend_nnapi_short">NNAPI</string>
+    <string name="backend_detection">Texterkennung (Detektion)</string>
+    <string name="backend_recognition">Texterkennung (Lesen)</string>
+    <string name="settings_backend_info">Auto prüft NNAPI, dann XNNPACK, dann CPU und fällt bei Fehlern zurück. Detektion und Erkennung können unterschiedliche Beschleunigungen nutzen.</string>
+    <string name="settings_backend_effective">Aktiv — Detektion: %1$s · Erkennung: %2$s</string>
+    <string name="settings_backend_probing">Backends werden geprüft…</string>
+    <string name="settings_backend_probe_failed">Prüfung fehlgeschlagen: %1$s</string>
+    <string name="settings_engine_info">PP-OCRv5 (ONNX, offline) über ONNX Runtime. Native C++-Vor-/Nachverarbeitung. Beschleunigung erscheint erst nach Gerätevalidierung.</string>
+    <string name="settings_missing_models">Modelle fehlen. Installieren Sie die App erneut, um die enthaltenen Modelle wiederherzustellen.</string>
+    <string name="settings_about">Über RepidOcr</string>
+    <string name="settings_about_info">Field Notes · Offline-OCR. Ursprünglicher Code und Dokumentation: AGPL-3.0-only. Details unter Lizenzen und Bedingungen.</string>
+    <string name="settings_apply">Anwenden</string>
+    <string name="settings_applied">Einstellungen angewendet</string>
+
+    <!-- Licenses and terms -->
+    <string name="license_title">Lizenzen und Bedingungen</string>
+    <string name="license_project_title">Projektlizenz</string>
+    <string name="license_project_info">Der ursprüngliche Code und die Dokumentation von RepidOcr Android sind unter der GNU Affero General Public License, nur Version 3 (AGPL-3.0-only), lizenziert. Die vollständige englische Lizenz steht unten bereit und ist offline verfügbar.</string>
+    <string name="license_rights_title">Nutzung, Änderung und Weitergabe</string>
+    <string name="license_rights_info">Sie dürfen die Software gemäß den Bedingungen der AGPL-3.0-only nutzen, untersuchen, ändern und weitergeben. Bewahren Sie bei der Weitergabe lizenzierter Software die erforderlichen Hinweise und stellen Sie die Korrespondierende Quelle bereit, wie die Lizenz verlangt. Wenn Sie das Programm ändern und Nutzer remote über ein Netzwerk damit interagieren, verlangt § 13, diesen Nutzern Zugang zur Korrespondierenden Quelle Ihrer geänderten Version anzubieten.</string>
+    <string name="license_warranty_title">Gewährleistung und Erkennungsergebnisse</string>
+    <string name="license_warranty_info">Die Software wird ohne Gewährleistung bereitgestellt, soweit anwendbares Recht dies zulässt. Der Gewährleistungsausschluss und die Haftungsbeschränkung finden sich in §§ 15–17 der Lizenz. Die OCR kann Fehler machen oder Text auslassen; prüfen Sie Ergebnisse an der Quelle, bevor Sie sich darauf verlassen oder sie weitergeben.</string>
+    <string name="license_third_party_title">Drittkomponenten und Modelle</string>
+    <string name="license_third_party_info">Drittkomponenten behalten ihre eigenen Lizenzen und Hinweise. Lesen Sie den gebündelten Katalog für Abhängigkeitsversionen, Urheberrechtshinweise und vollständige Lizenztexte, einschließlich ONNX-Runtime-Fremdhinweisen und Hinweisen der nativen Android-Laufzeit. Die PP-OCRv5-Modelle und das Wörterbuch stammen von PaddleOCR und werden von RapidAI/RapidOCR unter Apache-2.0 gehostet.</string>
+    <string name="license_third_party_open">Drittlizenzen lesen</string>
+    <string name="license_third_party_catalog_title">Drittlizenzen</string>
+    <string name="license_third_party_catalog_info">Wählen Sie eine Komponente, um ihre Lizenz und Hinweise offline zu lesen. Der Katalog umfasst aufgelöste Release-Abhängigkeiten, zusätzliche Debug-Abhängigkeiten, OCR-Modelle und Wörterbuch sowie Hinweise der nativen Laufzeit. Upstream-Rechtstexte bleiben in ihrer Originalsprache erhalten. Die ONNX-Runtime- und NDK-Hinweissammlungen beschreiben auch Komponenten anderer Upstream-Build-Konfigurationen.</string>
+    <string name="license_scope_debug">Nur Debug-Builds</string>
+    <string name="license_scope_bundled">In Release- und Debug-Builds enthalten</string>
+    <string name="license_notices_title">Lizenz und Hinweise</string>
+    <string name="license_summary_note">Der obige Text ist eine Zusammenfassung. Die Projektlizenz regelt der vollständige Text der GNU AGPL v3 unten. Die englische Lizenz wird in jeder App-Sprache angezeigt.</string>
+    <string name="license_show_full_text">Vollständige GNU AGPL v3 lesen</string>
+    <string name="license_hide_full_text">Vollständige Lizenz ausblenden</string>
+    <string name="license_loading">Lizenz wird geladen…</string>
+    <string name="license_load_failed">Die gebündelte Lizenz ließ sich nicht laden. Schließen Sie diese Seite und versuchen Sie es erneut.</string>
+
+    <string name="picker_title">Beispiele wählen</string>
+    <string name="picker_info">Ein einzelnes Bild öffnet die Prüfung. Mehrere Bilder warten im Stapel, bis Sie auf Start tippen.</string>
+    <string name="picker_use">Auswahl verwenden (%1$d)</string>
+
+    <string name="cd_logo">RepidOcr-Logo</string>
+    <string name="cd_snapshot">Ergebnis-Schnappschuss</string>
+    <string name="cd_region">%1$s</string>
+    <string name="snackbar_session_only">Nur Sitzung</string>
+</resources>

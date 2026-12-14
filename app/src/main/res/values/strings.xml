@@ -1,0 +1,241 @@
+<resources>
+    <string name="app_name" translatable="false">RepidOcr</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_scan">Recognize</string>
+    <string name="nav_batch">Batch</string>
+    <string name="nav_history">History</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_keep_editing">Keep editing</string>
+    <string name="action_discard">Discard changes</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_open">Open result</string>
+    <string name="action_view_all">View all</string>
+
+    <!-- Home -->
+    <string name="home_headline">Good words.\nAnywhere.</string>
+    <string name="home_intro">Turn the things you see into text you can use.</string>
+    <string name="home_capture">Take a photo</string>
+    <string name="home_gallery">Choose image</string>
+    <string name="home_privacy">Offline by design. Your images stay yours.</string>
+    <string name="home_recent">Your latest</string>
+    <string name="home_no_history">Your archive is ready for its first words.</string>
+    <string name="home_extracted">Words, kept.</string>
+    <string name="home_engine_ready">Engine ready · %1$s</string>
+    <string name="home_engine_loading">Loading engine…</string>
+    <string name="home_engine_unavailable">Engine unavailable · %1$s</string>
+    <string name="gallery_import_failed">Could not open that image. Choose another image and try again.</string>
+
+    <!-- Camera -->
+    <string name="camera_title">Find your words</string>
+    <string name="camera_hint">Keep the page inside the frame</string>
+    <string name="camera_shutter">Shutter</string>
+    <string name="camera_flash">Toggle flash</string>
+    <string name="camera_permission_title">Camera access is unavailable.</string>
+    <string name="camera_permission_info">Recognizing a photo needs the camera. You can still pick an image from the gallery, or open App settings to grant access.</string>
+    <string name="camera_permission_open_settings">Open App settings</string>
+    <string name="camera_capture_failed">Capture failed. You can retry or pick an image instead.</string>
+
+    <!-- Review -->
+    <string name="review_title">Review image</string>
+    <string name="review_info">Check orientation and framing before recognition.</string>
+    <string name="review_rotate">Rotate 90°</string>
+    <string name="review_crop_center">Center crop</string>
+    <string name="review_crop_full">Full page</string>
+    <string name="review_recognize">Recognize</string>
+    <string name="review_retake">Retake</string>
+    <string name="review_replace">Choose another image</string>
+
+    <!-- Recognizing -->
+    <string name="recognizing_headline">Reading the page.</string>
+    <string name="stage_preparing">Prepare image</string>
+    <string name="stage_detecting">Find text regions</string>
+    <string name="stage_reading">Read the text</string>
+    <string name="stage_running">Running</string>
+    <string name="recognizing_cancel_title">Stop recognition?</string>
+    <string name="recognizing_cancel_info">The active native step may finish before cancellation takes effect.</string>
+    <string name="recognizing_stopping">Stopping after the current step…</string>
+    <string name="recognizing_canceled_title">Recognition canceled.</string>
+    <string name="recognizing_source_retained">Your source and framing are retained.</string>
+    <string name="recognizing_backend">Backend: %1$s</string>
+
+    <!-- Outcome states -->
+    <string name="outcome_empty_title">No words found.</string>
+    <string name="outcome_empty_info">Try a clearer image, a different crop, or another orientation.</string>
+    <string name="outcome_failed_title">Could not read this page.</string>
+    <string name="outcome_failed_info">The engine returned an error. Your image is still available.</string>
+    <string name="outcome_review_again">Review image</string>
+    <string name="outcome_busy">The engine is busy. Pause the batch and wait for its current item before starting another job.</string>
+
+    <!-- Result -->
+    <string name="result_headline">Words, found.</string>
+    <string name="result_tab_original">Image</string>
+    <string name="result_tab_text">Text</string>
+    <string name="result_tab_table">Table</string>
+    <string name="result_copy_all">Copy all</string>
+    <string name="result_export">Export</string>
+    <string name="result_share">Share text</string>
+    <string name="result_actions">Result actions</string>
+    <string name="result_edit_text">Edit text</string>
+    <string name="result_restore_original">Restore original text</string>
+    <string name="result_saved_badge">Saved locally</string>
+    <string name="result_session_badge">Session only</string>
+    <string name="result_select_hint">Tap a region to copy its original text.</string>
+    <string name="result_selected_region">Selected region</string>
+    <string name="result_region_copy">Copy original block</string>
+    <string name="result_corrected_badge">Manually corrected</string>
+    <string name="result_original_note">Region copying uses the original OCR blocks.</string>
+    <string name="result_blocks_meta">%1$d text blocks · %2$d characters</string>
+    <string name="result_no_table">No table was found in this image.</string>
+    <string name="result_open_text_tab">Open Text</string>
+    <string name="result_reset_zoom">Reset zoom</string>
+    <string name="result_zoom">Zoom image</string>
+    <string name="result_history_off">History is off for this job.</string>
+    <string name="result_characters">characters</string>
+
+    <!-- Correction editor -->
+    <string name="edit_title">Make the words right.</string>
+    <string name="edit_save">Save correction</string>
+    <string name="edit_empty_note">An empty correction is intentional; text copy and export stay disabled.</string>
+    <string name="edit_saved">Correction saved</string>
+    <string name="edit_dirty_title">Keep your changes?</string>
+    <string name="edit_dirty_info">The current draft has not been saved.</string>
+
+    <!-- Restore / delete -->
+    <string name="restore_title">Restore original text?</string>
+    <string name="restore_info">This removes the manual correction. The original OCR blocks are retained.</string>
+    <string name="delete_record">Delete history record</string>
+    <string name="delete_title">Remove this local record?</string>
+    <string name="delete_info">The archive entry will be removed. The currently open result stays available for this session.</string>
+    <string name="history_updated">Local history updated</string>
+
+    <!-- Copy / export -->
+    <string name="copy_preview_title">Copy preview</string>
+    <string name="copy_fallback_info">Clipboard is unavailable. Select the full text below.</string>
+    <string name="copied_prefix">Copied:</string>
+    <string name="export_title">Take the words with you.</string>
+    <string name="export_txt">Plain text (.txt)</string>
+    <string name="export_json">Structured data (.json)</string>
+    <string name="export_failed">Export failed. You can try another location.</string>
+    <string name="export_saved">Exported</string>
+
+    <!-- Batch -->
+    <string name="batch_headline">One queue.\nMany pages.</string>
+    <string name="batch_processed">processed</string>
+    <string name="batch_done">Done</string>
+    <string name="batch_failed">Failed</string>
+    <string name="batch_no_text">No text</string>
+    <string name="batch_waiting">Waiting</string>
+    <string name="batch_canceled">Canceled</string>
+    <string name="batch_start">Start queue</string>
+    <string name="batch_pause">Pause after current</string>
+    <string name="batch_resume">Resume queue</string>
+    <string name="batch_paused">Paused</string>
+    <string name="batch_pause_requested">Finishing the current image before pausing.</string>
+    <string name="batch_running">Running</string>
+    <string name="batch_finished">Queue finished</string>
+    <string name="batch_idle">Ready when you are</string>
+    <string name="batch_add">Add images</string>
+    <string name="batch_remove">Remove waiting item</string>
+    <string name="batch_empty">Add a few pages to begin.</string>
+    <string name="batch_added">Images added to the queue</string>
+    <string name="batch_stage">%1$s · %2$s</string>
+
+    <!-- History -->
+    <string name="history_headline">A small archive.\nAll yours.</string>
+    <string name="history_search_hint">Search recognized text</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_photos">Photos</string>
+    <string name="history_filter_imports">Imports</string>
+    <string name="history_no_matches">No matching records. Try another word.</string>
+    <string name="history_clear_search">Clear search</string>
+    <string name="history_read_failed">Could not refresh history. Previously loaded records are retained.</string>
+    <string name="history_retry_read">Retry loading</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_clear_title">Clear local history?</string>
+    <string name="history_clear_info">Only archive entries and their snapshots are removed. Active jobs and queue items remain.</string>
+    <string name="history_today">Today</string>
+    <string name="history_yesterday">Yesterday</string>
+    <string name="history_earlier">Earlier</string>
+    <string name="history_records">%1$d records</string>
+    <string name="history_source_camera">Photos</string>
+    <string name="history_source_import">Imports</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Paper</string>
+    <string name="theme_dark">Graphite</string>
+    <string name="settings_language">App language</string>
+    <string name="language_device">Device language</string>
+    <string name="language_en">English</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_zh_hant">繁體中文</string>
+    <string name="language_fr">Français</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_ja">日本語</string>
+    <string name="settings_data">Your data</string>
+    <string name="settings_save_history">Save future results</string>
+    <string name="settings_save_history_info">Applies to future jobs. Existing history is retained.</string>
+    <string name="settings_engine">Recognition</string>
+    <string name="settings_backend">Inference offload</string>
+    <string name="backend_auto">Auto</string>
+    <string name="backend_cpu">CPU</string>
+    <string name="backend_xnnpack">XNNPACK</string>
+    <string name="backend_nnapi">NNAPI (GPU/NPU)</string>
+    <string name="backend_nnapi_short">NNAPI</string>
+    <string name="backend_detection">Text detection</string>
+    <string name="backend_recognition">Text recognition</string>
+    <string name="settings_backend_info">Auto probes NNAPI, then XNNPACK, then CPU, and falls back on failure. Detection and recognition can use different offloads.</string>
+    <string name="settings_backend_effective">Effective — detection: %1$s · recognition: %2$s</string>
+    <string name="settings_backend_probing">Probing backends…</string>
+    <string name="settings_backend_probe_failed">Probe failed: %1$s</string>
+    <string name="settings_engine_info">PP-OCRv5 (ONNX, offline) via ONNX Runtime. C++ native pre/post-processing. Acceleration appears only after device validation.</string>
+    <string name="settings_missing_models">Models are missing. Reinstall the app to restore the bundled models.</string>
+    <string name="settings_about">About RepidOcr</string>
+    <string name="settings_about_info">Field Notes · offline OCR. Original code and documentation: AGPL-3.0-only. See Licenses and terms for details.</string>
+    <string name="settings_apply">Apply</string>
+    <string name="settings_applied">Settings applied</string>
+
+    <!-- Licenses and terms -->
+    <string name="license_title">Licenses and terms</string>
+    <string name="license_project_title">Project license</string>
+    <string name="license_project_info">RepidOcr Android’s original code and documentation are licensed under the GNU Affero General Public License, version 3 only (AGPL-3.0-only). The complete English license is included below and is available offline.</string>
+    <string name="license_rights_title">Use, modification, and redistribution</string>
+    <string name="license_rights_info">You may use, study, modify, and redistribute the software under the AGPL-3.0-only terms. When distributing covered software, preserve the required notices and provide Corresponding Source as the license requires. If you modify the program and users interact with it remotely over a network, section 13 requires offering those users access to the Corresponding Source of your modified version.</string>
+    <string name="license_warranty_title">Warranty and recognition results</string>
+    <string name="license_warranty_info">The software is provided without warranty, to the extent permitted by applicable law. The warranty disclaimer and limitation of liability are set out in sections 15–17 of the license. OCR may produce errors or omit text; check results against the source before relying on or sharing them.</string>
+    <string name="license_third_party_title">Third-party components and models</string>
+    <string name="license_third_party_info">Third-party components retain their own licenses and notices. Read the bundled catalog for dependency versions, copyright statements, and full license texts, including ONNX Runtime’s third-party notices and the Android native runtime notices. PP-OCRv5 models and the dictionary are provided by PaddleOCR and hosted by RapidAI/RapidOCR under Apache-2.0.</string>
+    <string name="license_third_party_open">Read third-party licenses</string>
+    <string name="license_third_party_catalog_title">Third-party licenses</string>
+    <string name="license_third_party_catalog_info">Select a component to read its license and notices offline. This catalog covers resolved release dependencies, additional debug dependencies, OCR models and dictionary, and native runtime notices. Upstream legal texts are preserved in their original language. ONNX Runtime and NDK notice collections also describe components used by other upstream build configurations.</string>
+    <string name="license_scope_debug">Debug builds only</string>
+    <string name="license_scope_bundled">Included in release and debug builds</string>
+    <string name="license_notices_title">License and notices</string>
+    <string name="license_summary_note">The text above is a summary. The complete GNU AGPL v3 below sets out the project license terms. The English license is shown in every app language.</string>
+    <string name="license_show_full_text">Read complete GNU AGPL v3</string>
+    <string name="license_hide_full_text">Hide complete license</string>
+    <string name="license_loading">Loading license…</string>
+    <string name="license_load_failed">Could not load the bundled license. Close this page and try again.</string>
+
+    <!-- Picker -->
+    <string name="picker_title">Choose samples</string>
+    <string name="picker_info">One image opens Review. Multiple images wait in Batch until you tap Start.</string>
+    <string name="picker_use">Use selection (%1$d)</string>
+
+    <!-- Accessibility / misc -->
+    <string name="cd_logo">RepidOcr logo</string>
+    <string name="cd_snapshot">Result snapshot</string>
+    <string name="cd_region">%1$s</string>
+    <string name="snackbar_session_only">Session only</string>
+</resources>

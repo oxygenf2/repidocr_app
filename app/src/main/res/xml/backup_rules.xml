@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Legacy backup rules (pre-Android 12). OCR history stays on this device:
+     exclude recognized text and source snapshots from backups. Preferences stay backed up. -->
+<full-backup-content>
+    <exclude domain="file" path="history.json" />
+    <exclude domain="file" path="history.json.tmp" />
+    <exclude domain="file" path="history/" />
+</full-backup-content>

@@ -1,0 +1,84 @@
+# Local IDE and SDK configuration
+*.iml
+.idea/
+local.properties
+
+# Gradle, Kotlin, and native build output (at every module level)
+.gradle/
+.kotlin/
+.local/
+build/
+/dist/
+.externalNativeBuild/
+.cxx/
+
+# Standalone native-test/compiler output; source and Gradle Wrapper stay visible
+*.o
+*.obj
+*.so
+*.a
+*.lib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+/tools/native-image-test
+/tools/repidocr-native-test
+
+# Packages, signing material, and local signing configuration
+*.apk
+*.ap_
+*.aab
+*.apks
+*.apk.idsig
+output-metadata.json
+*.jks
+*.keystore
+*.keystore.base64
+*.jks.base64
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+keystore.properties
+signing.properties
+key.properties
+/google-services.json
+service-account*.json
+credentials/
+.env
+*.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+
+# Temporary model downloads; model assets are tracked with Git LFS.
+/app/src/main/assets/models/*.part
+/app/src/main/assets/models/*.tmp
+
+# Local captures and diagnostics; docs/screenshots/ is intentionally retained
+/captures/
+/history/
+*.log
+*.hprof
+*.heapdump
+hs_err_pid*
+replay_pid*
+
+# Local helper-script caches and virtual environments
+__pycache__/
+*.py[cod]
+/.venv/
+/venv/
+
+# OS and editor leftovers
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*.orig
+*~

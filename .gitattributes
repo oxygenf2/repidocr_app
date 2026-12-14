@@ -1,0 +1,9 @@
+# Preserve Linux entry points when checked out from Windows workstations.
+/gradlew text eol=lf
+/tools/ci/*.sh text eol=lf
+/.github/workflows/*.yml text eol=lf
+# Legal texts are content-addressed by SHA-256; never normalize line endings.
+/app/src/main/assets/licenses/third-party/texts/*.txt -text
+docs/screenshots/*.png filter=lfs diff=lfs merge=lfs -text
+app/src/main/assets/models/*.onnx filter=lfs diff=lfs merge=lfs -text
+app/src/main/assets/models/*.txt filter=lfs diff=lfs merge=lfs -text

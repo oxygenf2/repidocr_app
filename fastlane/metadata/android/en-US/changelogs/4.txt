@@ -1,0 +1,3 @@
+Packaging improvements.
+
+- Improved app packaging and model delivery.

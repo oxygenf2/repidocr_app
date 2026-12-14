@@ -1,0 +1,5 @@
+androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7
+
+Published license: The Apache Software License, Version 2.0
+Source archive: https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-ktx/2.8.7/lifecycle-viewmodel-ktx-2.8.7-sources.jar
+This source archive contains no separate license or copyright notices.
